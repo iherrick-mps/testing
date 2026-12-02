@@ -51,6 +51,34 @@ let current = 0;
 let answers = [];
 
 // ─────────────────────────────────────────────────────────────────────────────
+//  SAVED PROGRESS — answers, the current question and whether results were shown
+//  live in this browser, so a closed tab or a refresh picks up where you left off.
+//  Results are recalculated from the saved answers, so they come back exactly.
+// ─────────────────────────────────────────────────────────────────────────────
+const SAVE_KEY = 'careerCompass.progress.v1';
+let finished = false;
+
+function saveProgress() {
+  try {
+    localStorage.setItem(SAVE_KEY, JSON.stringify({ answers, current, finished, n: QUESTIONS.length, saved: Date.now() }));
+  } catch (e) { /* private window or storage blocked: the test still works, it just won't remember */ }
+}
+
+function loadProgress() {
+  try {
+    const s = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null');
+    if (!s || s.n !== QUESTIONS.length || !Array.isArray(s.answers) || s.answers.length !== QUESTIONS.length) return null;
+    // ignore answers that no longer exist (if a question lost an option)
+    s.answers = s.answers.map((a, i) => (Number.isInteger(a) && a >= 0 && a < QUESTIONS[i].responses.length) ? a : null);
+    return s;
+  } catch (e) { return null; }
+}
+
+function clearProgress() {
+  try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
 //  MBTI TYPE NAMES
 // ─────────────────────────────────────────────────────────────────────────────
 const MBTI_NAMES = {
@@ -79,12 +107,25 @@ async function init() {
 
     // Update header subtitle with live counts
     document.getElementById('header-sub').textContent =
-      `${QUESTIONS.length} questions · ${JOBS.length} possible career matches · discover your personality type + top 10 paths`;
+      `${QUESTIONS.length} quick questions · ${JOBS.length} jobs to match · your answers save as you go`;
 
     document.getElementById('loading').style.display     = 'none';
-    document.getElementById('quiz-section').style.display = 'block';
 
+    // Pick up where this browser left off
+    const saved = loadProgress();
+    if (saved) {
+      answers  = saved.answers;
+      current  = Math.min(Math.max(0, saved.current | 0), QUESTIONS.length - 1);
+      finished = !!saved.finished && answers.every(a => a !== null);
+    }
+    if (finished) {
+      showResults();
+      showToast('welcome back! here are your saved results');
+      return;
+    }
+    document.getElementById('quiz-section').style.display = 'block';
     render();
+    if (saved && answers.some(a => a !== null)) showToast(`welcome back! you're on question ${current + 1}`);
   } catch (err) {
     document.getElementById('loading').textContent =
       `Failed to load data: ${err.message}. Make sure all JSON files are in the same folder as index.html.`;
@@ -120,21 +161,34 @@ function render() {
     current === QUESTIONS.length - 1 ? 'see my results →' : 'next →';
 }
 
+let autoNextTimer = null;
+
 function pick(i) {
   answers[current] = i;
+  saveProgress();
   render();
+  // go on to the next question by itself (not on the last one, so results are never a surprise)
+  clearTimeout(autoNextTimer);
+  if (current < QUESTIONS.length - 1) {
+    const at = current;
+    autoNextTimer = setTimeout(() => { if (current === at) goNext(); }, 350);
+  }
 }
 
 function goNext() {
+  clearTimeout(autoNextTimer);
   if (answers[current] === null) return;
   if (current === QUESTIONS.length - 1) { showResults(); return; }
   current++;
+  saveProgress();
   render();
 }
 
 function goBack() {
+  clearTimeout(autoNextTimer);
   if (current === 0) return;
   current--;
+  saveProgress();
   render();
 }
 
@@ -365,6 +419,9 @@ function showResults() {
   // Global best score — used as the denominator for ALL % match values
   const globalBest = ranked[0].score;
 
+  finished = true;
+  saveProgress();
+
   // Store for sendResults()
   _lastS          = s;
   _lastMbti       = mbti;
@@ -390,7 +447,7 @@ function showResults() {
   res.innerHTML = `
     <h1>your results</h1>
     <p class="sub" style="margin-bottom:1.2rem">
-      here's what your answers suggest — use these as starting points to explore, not final answers
+      these jobs match your answers. use them as ideas to explore, not as final answers. your results are saved in this browser.
     </p>
 
     <!-- Share buttons -->
@@ -438,7 +495,7 @@ function showResults() {
 
     <div class="divider"></div>
     <p style="font-size:13px;font-weight:400;color:var(--color-text-secondary);margin-bottom:1rem;font-style:italic">
-      your top 30 career matches out of ${JOBS.length} — sorted by best fit
+      your top 30 job matches out of ${JOBS.length}. best match first.
     </p>
 
     ${ranked.slice(0, 30).map((j, i) => {
@@ -856,6 +913,10 @@ async function exportImage(mode) {
 //  RESTART
 // ─────────────────────────────────────────────────────────────────────────────
 function restart() {
+  if (!confirm('Start over? This erases your answers and your results.')) return;
+  clearTimeout(autoNextTimer);
+  clearProgress();
+  finished = false;
   current = 0;
   answers = new Array(QUESTIONS.length).fill(null);
   document.getElementById('quiz-section').style.display = 'block';
