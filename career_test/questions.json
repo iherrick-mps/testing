@@ -187,15 +187,15 @@
       },
       {
         "text": "Helping the world would be nice, but I don't need it",
-        "weights": { "impact": 1 }
+        "weights": { "impact": 2 }
       },
       {
         "text": "Helping the world is very important in my job",
-        "weights": { "impact": 3 }
+        "weights": { "impact": 5 }
       },
       {
         "text": "Helping the world is the whole point of my job",
-        "weights": { "impact": 4 }
+        "weights": { "impact": 8 }
       }
     ]
   },
@@ -1070,31 +1070,6 @@
     ]
   },
   {
-    "id": "q43",
-    "section": "content",
-    "badge": "badge-content",
-    "label": "interest",
-    "question": "Do you want a job that has been around for 100 years, or a brand-new kind of job?",
-    "responses": [
-      {
-        "text": "I want an old kind of job I can be great at",
-        "weights": { "risk": -4, "S": 2, "J": 2 }
-      },
-      {
-        "text": "I want an older job that still changes a little",
-        "weights": { "risk": -2 }
-      },
-      {
-        "text": "I want a brand-new kind of job",
-        "weights": { "risk": 3, "N": 2 }
-      },
-      {
-        "text": "I want to invent a new kind of job myself",
-        "weights": { "risk": 4, "N": 3, "creative": 2, "school": 2 }
-      }
-    ]
-  },
-  {
     "id": "q44",
     "section": "content",
     "badge": "badge-content",
@@ -1366,31 +1341,6 @@
       {
         "text": "A boring-sounding job is fine. Good work is what matters",
         "weights": { "cool": 0 }
-      }
-    ]
-  },
-  {
-    "id": "q55",
-    "section": "content",
-    "badge": "badge-content",
-    "label": "interest",
-    "question": "Do you want a job that is the same every year, or one that changes a lot?",
-    "responses": [
-      {
-        "text": "I want a job that's the same every year",
-        "weights": { "risk": -3, "J": 2, "hours": 3 }
-      },
-      {
-        "text": "I want a job that's mostly the same, with a little change",
-        "weights": { "risk": -2, "J": 1 }
-      },
-      {
-        "text": "I'd get bored if my job was the same every year",
-        "weights": { "risk": 2, "P": 1 }
-      },
-      {
-        "text": "I want a job that changes a lot",
-        "weights": { "risk": 3, "P": 2 }
       }
     ]
   },

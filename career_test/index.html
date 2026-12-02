@@ -340,10 +340,12 @@ function scoreJob(job, s, mbti) {
     score += Math.max(-12, (4 - diff * 0.8) * w);
   }
 
-  // MBTI bonus
+  // MBTI bonus — how far the job leans toward the student's letter rather than its opposite
+  // (2026-12: 96 jobs scored high on both sides of a pair, e.g. S and N, so they got a bonus from every student)
+  const OPPOSITE = { E: 'I', I: 'E', S: 'N', N: 'S', T: 'F', F: 'T', J: 'P', P: 'J' };
   const mbtiKeys = Object.values(FIELDS).filter(f => f.type === 'mbti');
   mbtiKeys.forEach(f => {
-    if (mbti.includes(f.key)) score += (job[f.key] || 0) * f.weight;
+    if (mbti.includes(f.key)) score += ((job[f.key] || 0) - (job[OPPOSITE[f.key]] || 0)) * f.weight;
   });
 
   // Interests — the job's strongest matching interest, compared with the student's average interest,

@@ -75,7 +75,7 @@
     "key": "impact",
     "label": "Impact",
     "type": "soft",
-    "weight": 2.0,
+    "weight": 3.0,
     "signed": false,
     "desc": "How important it is to the student that their work visibly improves the world.",
     "bar_label": "impact",
