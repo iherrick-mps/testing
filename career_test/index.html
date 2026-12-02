@@ -239,14 +239,15 @@ function calcScores() {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-//  RANGES — how many points the questions can give each trait (2026-12 scoring fix).
-//  Traits fed by many questions (hands-on: 23, risk: 19) used to max out for almost
-//  everyone, and small interests (aerospace: 7 points) could barely move a result.
-//  Every trait and interest is now scaled by its own possible range.
+//  RANGES — how many points the questions can give each interest and personality
+//  letter (2026-12 scoring fix). Traits keep the original ÷4 scale: tested on
+//  simulated students, that gave the most different jobs at the top.
+//  Interests (aerospace can only earn 7 points, trades 38) and personality letters
+//  (S/N come from 19 questions, E/I from 7–8) are scaled by their own range.
 // ─────────────────────────────────────────────────────────────────────────────
 let RANGE = null;
-const INTEREST_WEIGHT = 25;   // how much the "what do you like?" answers count
-const INTEREST_FLOOR  = 12;   // so a 3-point interest can't max out from one answer
+const INTEREST_WEIGHT = 12;   // how much the "what do you like?" answers count
+const INTEREST_FLOOR  = 20;   // so a small interest can't max out from one answer
 
 function ranges() {
   if (RANGE) return RANGE;
@@ -264,16 +265,10 @@ function ranges() {
   return RANGE;
 }
 
-// a student's raw points for a trait, on the jobs' 0–5 scale (-5–5 for signed traits)
+// a student's raw points for a trait, on the jobs' scale (the original ÷4 scale; school is signed)
 function trait(key, val) {
-  const r = ranges()[key] || { lo: 0, hi: 0 };
-  const v = val || 0;
-  const signed = FIELDS[key] && FIELDS[key].signed;
-  if (signed) {
-    const x = v >= 0 ? (r.hi ? 5 * v / r.hi : 0) : (r.lo ? -5 * v / r.lo : 0);
-    return Math.max(-5, Math.min(5, x));
-  }
-  return r.hi ? Math.max(0, Math.min(5, 5 * v / r.hi)) : 0;
+  if (key === 'school') return Math.max(-5, Math.min(5, (val || 0) / 4));
+  return Math.min((val || 0) / 4, 5);
 }
 
 // each interest from 0 to 1
@@ -542,10 +537,10 @@ function showResults() {
 
     <div class="divider"></div>
     <p style="font-size:13px;font-weight:400;color:var(--color-text-secondary);margin-bottom:1rem;font-style:italic">
-      your top 30 job matches out of ${JOBS.length}. best match first.
+      your top 10 job matches out of ${JOBS.length}. best match first.
     </p>
 
-    ${ranked.slice(0, 30).map((j, i) => {
+    ${ranked.slice(0, 10).map((j, i) => {
       const pct = Math.round((j.score / globalBest) * 100);
       const rankLabel = i === 0 ? '#1 — best match' : `#${i + 1}`;
       return `
