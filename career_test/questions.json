@@ -107,10 +107,6 @@
     "question": "After a long day with lots of people, you feel:",
     "responses": [
       {
-        "text": "Full of energy. I love being with people",
-        "weights": { "E": 2 }
-      },
-      {
         "text": "Tired. I need quiet time",
         "weights": { "I": 2 }
       },
@@ -121,6 +117,10 @@
       {
         "text": "About the same as before",
         "weights": { "I": 1 }
+      },
+      {
+        "text": "Full of energy. I love being with people",
+        "weights": { "E": 2 }
       }
     ]
   },
@@ -132,20 +132,20 @@
     "question": "Be honest. How much do you care about money?",
     "responses": [
       {
-        "text": "A lot. I want to make as much as I can",
-        "weights": { "money": 4 }
-      },
-      {
-        "text": "It matters a lot, but it is not everything",
-        "weights": { "money": 3 }
+        "text": "Not much at all",
+        "weights": { "money": 0 }
       },
       {
         "text": "I want enough, but I would take less to do work I love",
         "weights": { "money": 1 }
       },
       {
-        "text": "Not much at all",
-        "weights": { "money": 0 }
+        "text": "It matters a lot, but it is not everything",
+        "weights": { "money": 3 }
+      },
+      {
+        "text": "A lot. I want to make as much as I can",
+        "weights": { "money": 4 }
       }
     ]
   },
@@ -157,20 +157,20 @@
     "question": "Some jobs pay a lot but may hurt people or the planet a little, like weapons or oil. How do you feel?",
     "responses": [
       {
-        "text": "That does not bother me",
-        "weights": { "harm_ok": 4 }
-      },
-      {
-        "text": "I could do it if the pay is really high",
-        "weights": { "harm_ok": 3 }
+        "text": "No way. I would take less pay to do good work",
+        "weights": { "harm_ok": 0 }
       },
       {
         "text": "I would not feel good about it",
         "weights": { "harm_ok": 1 }
       },
       {
-        "text": "No way. I would take less pay to do good work",
-        "weights": { "harm_ok": 0 }
+        "text": "I could do it if the pay is really high",
+        "weights": { "harm_ok": 3 }
+      },
+      {
+        "text": "That does not bother me",
+        "weights": { "harm_ok": 4 }
       }
     ]
   },
@@ -182,20 +182,20 @@
     "question": "How much do you want your job to help the world?",
     "responses": [
       {
-        "text": "It is the whole point",
-        "weights": { "impact": 4 }
-      },
-      {
-        "text": "It is very important",
-        "weights": { "impact": 3 }
+        "text": "Not very much",
+        "weights": { "impact": 0 }
       },
       {
         "text": "It would be nice, but I don't need it",
         "weights": { "impact": 1 }
       },
       {
-        "text": "Not very much",
-        "weights": { "impact": 0 }
+        "text": "It is very important",
+        "weights": { "impact": 3 }
+      },
+      {
+        "text": "It is the whole point",
+        "weights": { "impact": 4 }
       }
     ]
   },
@@ -232,20 +232,20 @@
     "question": "How do you feel about working long or strange hours?",
     "responses": [
       {
-        "text": "Fine. I will work as much as it takes",
-        "weights": { "hours": 4 }
-      },
-      {
-        "text": "OK sometimes, but I want a life outside work",
-        "weights": { "hours": 2 }
+        "text": "No. Long hours are a deal breaker",
+        "weights": { "hours": 0 }
       },
       {
         "text": "I want the same hours every day",
         "weights": { "hours": 1 }
       },
       {
-        "text": "No. Long hours are a deal breaker",
-        "weights": { "hours": 0 }
+        "text": "OK sometimes, but I want a life outside work",
+        "weights": { "hours": 2 }
+      },
+      {
+        "text": "Fine. I will work as much as it takes",
+        "weights": { "hours": 4 }
       }
     ]
   },
@@ -307,20 +307,20 @@
     "question": "Some jobs send you far from home for weeks or months, like on a ship or a far-away work site. How do you feel?",
     "responses": [
       {
-        "text": "That sounds exciting",
-        "weights": { "outdoors": 2, "hours": 2, "risk": 1 }
-      },
-      {
-        "text": "OK if the pay is good",
-        "weights": { "hours": 2, "money": 1 }
+        "text": "No, I would not do that",
+        "weights": { "outdoors": -1, "hours": -1 }
       },
       {
         "text": "OK for a short time, not for long",
         "weights": { "hours": 1 }
       },
       {
-        "text": "No, I would not do that",
-        "weights": { "outdoors": -1, "hours": -1 }
+        "text": "OK if the pay is good",
+        "weights": { "hours": 2, "money": 1 }
+      },
+      {
+        "text": "That sounds exciting",
+        "weights": { "outdoors": 2, "hours": 2, "risk": 1 }
       }
     ]
   },
@@ -432,20 +432,20 @@
     "question": "How much do you want to pick your own work hours and place?",
     "responses": [
       {
-        "text": "A lot. I want to choose for myself",
-        "weights": { "hours": 0, "P": 2, "team": 0 }
-      },
-      {
-        "text": "Some. I want a little choice",
-        "weights": { "hours": 1, "P": 1 }
+        "text": "I like set hours. I want to know when I work",
+        "weights": { "hours": 3, "J": 2 }
       },
       {
         "text": "Set hours are fine if the work is fun",
         "weights": { "hours": 2, "J": 1 }
       },
       {
-        "text": "I like set hours. I want to know when I work",
-        "weights": { "hours": 3, "J": 2 }
+        "text": "Some. I want a little choice",
+        "weights": { "hours": 1, "P": 1 }
+      },
+      {
+        "text": "A lot. I want to choose for myself",
+        "weights": { "hours": 0, "P": 2, "team": 0 }
       }
     ]
   },
@@ -677,16 +677,16 @@
     "question": "How do you feel about work that can be dangerous, like heights, strong electricity or big machines?",
     "responses": [
       {
-        "text": "It does not bother me",
-        "weights": { "harm_ok": 2, "outdoors": 1, "risk": 1 }
+        "text": "I want to stay away from danger",
+        "weights": { "outdoors": -1, "hands": -1, "risk": -2 }
       },
       {
         "text": "A little scary, but I would get used to it",
         "weights": { "outdoors": 1 }
       },
       {
-        "text": "I want to stay away from danger",
-        "weights": { "outdoors": -1, "hands": -1, "risk": -2 }
+        "text": "It does not bother me",
+        "weights": { "harm_ok": 2, "outdoors": 1, "risk": 1 }
       },
       {
         "text": "That actually sounds fun",
@@ -702,8 +702,8 @@
     "question": "Which workday sounds better?",
     "responses": [
       {
-        "text": "Solving a problem nobody has solved before",
-        "weights": { "creative": 4, "N": 2, "risk": 1 }
+        "text": "Following the same steps to get the same good result",
+        "weights": { "creative": -1, "S": 2, "J": 1, "risk": -1 }
       },
       {
         "text": "Doing a clear job really well",
@@ -714,8 +714,8 @@
         "weights": { "creative": 2 }
       },
       {
-        "text": "Following the same steps to get the same good result",
-        "weights": { "creative": -1, "S": 2, "J": 1, "risk": -1 }
+        "text": "Solving a problem nobody has solved before",
+        "weights": { "creative": 4, "N": 2, "risk": 1 }
       }
     ]
   },
@@ -752,20 +752,20 @@
     "question": "Working outside in all kinds of weather sounds:",
     "responses": [
       {
-        "text": "Great. I would love to be out of an office",
-        "weights": { "outdoors": 4, "hands": 1, "risk": 1 }
-      },
-      {
-        "text": "OK, if the work matters",
-        "weights": { "outdoors": 2, "hands": 1 }
+        "text": "Like something I would stay away from",
+        "weights": { "outdoors": -1, "risk": -1 }
       },
       {
         "text": "OK if I have to",
         "weights": { "outdoors": 1 }
       },
       {
-        "text": "Like something I would stay away from",
-        "weights": { "outdoors": -1, "risk": -1 }
+        "text": "OK, if the work matters",
+        "weights": { "outdoors": 2, "hands": 1 }
+      },
+      {
+        "text": "Great. I would love to be out of an office",
+        "weights": { "outdoors": 4, "hands": 1, "risk": 1 }
       }
     ]
   },
@@ -777,20 +777,20 @@
     "question": "Writing code that runs right on a machine's chips (like the code inside a car or a game console) sounds:",
     "responses": [
       {
-        "text": "Really cool",
-        "weights": { "embedded": 3, "elec": 1, "cs": 2, "T": 1 }
-      },
-      {
-        "text": "OK, but I would rather make apps or websites",
-        "weights": { "cs": 2 }
+        "text": "Not for me",
+        "weights": { "elec": -1 }
       },
       {
         "text": "Confusing. I would rather work with the machine parts",
         "weights": { "hands": 2, "trade": 1, "elec": 1 }
       },
       {
-        "text": "Not for me",
-        "weights": { "elec": -1 }
+        "text": "OK, but I would rather make apps or websites",
+        "weights": { "cs": 2 }
+      },
+      {
+        "text": "Really cool",
+        "weights": { "embedded": 3, "elec": 1, "cs": 2, "T": 1 }
       }
     ]
   },
@@ -852,20 +852,20 @@
     "question": "How much do you want to come up with brand-new ideas at work?",
     "responses": [
       {
-        "text": "A lot. I want to invent things",
-        "weights": { "creative": 4, "N": 2, "risk": 1 }
-      },
-      {
-        "text": "Pretty much. I want to add my own ideas",
-        "weights": { "creative": 3, "N": 1 }
+        "text": "Not much. I would rather get great at one skill",
+        "weights": { "creative": -1, "S": 2, "risk": -1 }
       },
       {
         "text": "Sometimes is enough",
         "weights": { "creative": 1 }
       },
       {
-        "text": "Not much. I would rather get great at one skill",
-        "weights": { "creative": -1, "S": 2, "risk": -1 }
+        "text": "Pretty much. I want to add my own ideas",
+        "weights": { "creative": 3, "N": 1 }
+      },
+      {
+        "text": "A lot. I want to invent things",
+        "weights": { "creative": 4, "N": 2, "risk": 1 }
       }
     ]
   },
@@ -877,20 +877,20 @@
     "question": "How much do you want other people to think your job is cool?",
     "responses": [
       {
-        "text": "A lot",
-        "weights": { "cool": 4 }
-      },
-      {
-        "text": "Some. It would be nice",
-        "weights": { "cool": 2 }
+        "text": "Not at all",
+        "weights": { "cool": 0 }
       },
       {
         "text": "Not really. The work matters more",
         "weights": { "cool": 1 }
       },
       {
-        "text": "Not at all",
-        "weights": { "cool": 0 }
+        "text": "Some. It would be nice",
+        "weights": { "cool": 2 }
+      },
+      {
+        "text": "A lot",
+        "weights": { "cool": 4 }
       }
     ]
   },
@@ -927,20 +927,20 @@
     "question": "Some jobs change so fast you have to learn new things every year. How do you feel?",
     "responses": [
       {
-        "text": "Exciting. I love new things",
-        "weights": { "risk": 4, "N": 2, "P": 1 }
-      },
-      {
-        "text": "Fine. I like to keep learning",
-        "weights": { "risk": 2 }
+        "text": "No. I want skills that last a long time",
+        "weights": { "risk": -4, "S": 2, "J": 2 }
       },
       {
         "text": "Tiring. I would rather get great at one thing",
         "weights": { "risk": 0, "S": 1 }
       },
       {
-        "text": "No. I want skills that last a long time",
-        "weights": { "risk": -4, "S": 2, "J": 2 }
+        "text": "Fine. I like to keep learning",
+        "weights": { "risk": 2 }
+      },
+      {
+        "text": "Exciting. I love new things",
+        "weights": { "risk": 4, "N": 2, "P": 1 }
       }
     ]
   },
@@ -977,20 +977,20 @@
     "question": "Be honest. Do you like reading textbooks and studying hard ideas?",
     "responses": [
       {
-        "text": "Yes, I love it",
-        "weights": { "school": 4, "N": 2, "T": 1 }
-      },
-      {
-        "text": "It's OK. I will do it to get the job I want",
-        "weights": { "school": 2 }
+        "text": "No. I learn by doing, not reading",
+        "weights": { "school": -3, "S": 2, "hands": 1 }
       },
       {
         "text": "Not my favorite, but I can do it",
         "weights": { "school": -1 }
       },
       {
-        "text": "No. I learn by doing, not reading",
-        "weights": { "school": -3, "S": 2, "hands": 1 }
+        "text": "It's OK. I will do it to get the job I want",
+        "weights": { "school": 2 }
+      },
+      {
+        "text": "Yes, I love it",
+        "weights": { "school": 4, "N": 2, "T": 1 }
       }
     ]
   },
@@ -1052,20 +1052,20 @@
     "question": "Some jobs keep people alive, like making planes or medical tools safe. How do you feel about that much responsibility?",
     "responses": [
       {
-        "text": "That is what I want",
-        "weights": { "impact": 3, "risk": 2, "J": 1 }
-      },
-      {
-        "text": "It is serious, but I am ready for it",
-        "weights": { "impact": 2, "risk": 1 }
+        "text": "That would be too stressful for me",
+        "weights": { "risk": -2 }
       },
       {
         "text": "I would rather the stakes be lower",
         "weights": { "risk": -1 }
       },
       {
-        "text": "That would be too stressful for me",
-        "weights": { "risk": -2 }
+        "text": "It is serious, but I am ready for it",
+        "weights": { "impact": 2, "risk": 1 }
+      },
+      {
+        "text": "That is what I want",
+        "weights": { "impact": 3, "risk": 2, "J": 1 }
       }
     ]
   },
@@ -1127,20 +1127,20 @@
     "question": "How do you feel about a job with lots of meetings and teamwork every day?",
     "responses": [
       {
-        "text": "Great. I love being part of a team",
-        "weights": { "team": 4, "E": 2 }
-      },
-      {
-        "text": "I like teamwork, but I need quiet time too",
-        "weights": { "team": 2, "E": 1 }
+        "text": "I want to work alone. Meetings slow me down",
+        "weights": { "team": 0, "I": 2 }
       },
       {
         "text": "I want to check in sometimes and mostly work alone",
         "weights": { "team": 1, "I": 1 }
       },
       {
-        "text": "I want to work alone. Meetings slow me down",
-        "weights": { "team": 0, "I": 2 }
+        "text": "I like teamwork, but I need quiet time too",
+        "weights": { "team": 2, "E": 1 }
+      },
+      {
+        "text": "Great. I love being part of a team",
+        "weights": { "team": 4, "E": 2 }
       }
     ]
   },
@@ -1152,20 +1152,20 @@
     "question": "A friend calls at 9 PM on a school night. Their work computer is broken and they need your help now. What do you think?",
     "responses": [
       {
-        "text": "Sure. If work needs me, I go",
-        "weights": { "hours": 4, "team": 2 }
-      },
-      {
-        "text": "I would help this time, but not every time",
-        "weights": { "hours": 2 }
+        "text": "No. Nights are my time",
+        "weights": { "hours": 0 }
       },
       {
         "text": "I would feel bad saying no, but my free time matters",
         "weights": { "hours": 1 }
       },
       {
-        "text": "No. Nights are my time",
-        "weights": { "hours": 0 }
+        "text": "I would help this time, but not every time",
+        "weights": { "hours": 2 }
+      },
+      {
+        "text": "Sure. If work needs me, I go",
+        "weights": { "hours": 4, "team": 2 }
       }
     ]
   },
@@ -1177,20 +1177,20 @@
     "question": "Some jobs pay a lot but need you to work 60 to 80 hours a week for years. Is it worth it?",
     "responses": [
       {
-        "text": "Yes. I will work harder than everyone",
-        "weights": { "hours": 4, "money": 2, "risk": 1 }
-      },
-      {
-        "text": "For a few years, if it pays off",
-        "weights": { "hours": 3, "money": 1 }
+        "text": "No way. My life matters more than money",
+        "weights": { "hours": 0, "money": -1 }
       },
       {
         "text": "I will work hard, but not give up everything else",
         "weights": { "hours": 2 }
       },
       {
-        "text": "No way. My life matters more than money",
-        "weights": { "hours": 0, "money": -1 }
+        "text": "For a few years, if it pays off",
+        "weights": { "hours": 3, "money": 1 }
+      },
+      {
+        "text": "Yes. I will work harder than everyone",
+        "weights": { "hours": 4, "money": 2, "risk": 1 }
       }
     ]
   },
@@ -1202,20 +1202,20 @@
     "question": "How do you feel about a job where you win or lose because of how other people do their part?",
     "responses": [
       {
-        "text": "I love it. We win together",
-        "weights": { "team": 4, "E": 1 }
-      },
-      {
-        "text": "That's fine. I am used to teams",
-        "weights": { "team": 2 }
+        "text": "That would stress me out. I want it to be up to me",
+        "weights": { "team": 0, "I": 2 }
       },
       {
         "text": "I would rather be in charge of my own work",
         "weights": { "team": 1, "I": 1 }
       },
       {
-        "text": "That would stress me out. I want it to be up to me",
-        "weights": { "team": 0, "I": 2 }
+        "text": "That's fine. I am used to teams",
+        "weights": { "team": 2 }
+      },
+      {
+        "text": "I love it. We win together",
+        "weights": { "team": 4, "E": 1 }
       }
     ]
   },
@@ -1227,20 +1227,20 @@
     "question": "Some jobs in weapons or oil pay well and are steady, but they can cause harm. How do you feel?",
     "responses": [
       {
-        "text": "Fine. My job is my job",
-        "weights": { "harm_ok": 4 }
-      },
-      {
-        "text": "Mostly fine, if I believe in some of the mission",
-        "weights": { "harm_ok": 3 }
+        "text": "Not for me",
+        "weights": { "harm_ok": 0 }
       },
       {
         "text": "Not great. Only if I had no other choice",
         "weights": { "harm_ok": 1 }
       },
       {
-        "text": "Not for me",
-        "weights": { "harm_ok": 0 }
+        "text": "Mostly fine, if I believe in some of the mission",
+        "weights": { "harm_ok": 3 }
+      },
+      {
+        "text": "Fine. My job is my job",
+        "weights": { "harm_ok": 4 }
       }
     ]
   },
@@ -1302,20 +1302,20 @@
     "question": "In 15 years, how much do you want people to think your job sounds impressive?",
     "responses": [
       {
-        "text": "A lot. I want people to say wow",
-        "weights": { "cool": 4, "money": 1 }
-      },
-      {
-        "text": "Some. I want it to sound interesting",
-        "weights": { "cool": 3 }
+        "text": "Not at all. I pick work I like",
+        "weights": { "cool": 0 }
       },
       {
         "text": "A little, but it won't change my choice",
         "weights": { "cool": 1 }
       },
       {
-        "text": "Not at all. I pick work I like",
-        "weights": { "cool": 0 }
+        "text": "Some. I want it to sound interesting",
+        "weights": { "cool": 3 }
+      },
+      {
+        "text": "A lot. I want people to say wow",
+        "weights": { "cool": 4, "money": 1 }
       }
     ]
   },
@@ -1352,20 +1352,20 @@
     "question": "Some jobs are important and pay well, but nobody thinks they are exciting. How do you feel?",
     "responses": [
       {
-        "text": "Fine. Good work is what matters",
-        "weights": { "cool": 0 }
-      },
-      {
-        "text": "OK. I would rather have good work than a fancy title",
-        "weights": { "cool": 1 }
+        "text": "No. I want a job I can show off",
+        "weights": { "cool": 4 }
       },
       {
         "text": "I want people to notice my work a little",
         "weights": { "cool": 2 }
       },
       {
-        "text": "No. I want a job I can show off",
-        "weights": { "cool": 4 }
+        "text": "OK. I would rather have good work than a fancy title",
+        "weights": { "cool": 1 }
+      },
+      {
+        "text": "Fine. Good work is what matters",
+        "weights": { "cool": 0 }
       }
     ]
   },
@@ -1402,20 +1402,20 @@
     "question": "How do you feel about a job that is always safe, like office work, with no machines or heights?",
     "responses": [
       {
-        "text": "Perfect. I want a safe job",
-        "weights": { "risk": -3, "outdoors": -1, "hands": -1 }
-      },
-      {
-        "text": "Good. I don't look for danger",
-        "weights": { "risk": -1, "outdoors": -1 }
+        "text": "Sounds boring. I want some real danger",
+        "weights": { "risk": 2, "outdoors": 1 }
       },
       {
         "text": "It doesn't matter to me",
         "weights": {}
       },
       {
-        "text": "Sounds boring. I want some real danger",
-        "weights": { "risk": 2, "outdoors": 1 }
+        "text": "Good. I don't look for danger",
+        "weights": { "risk": -1, "outdoors": -1 }
+      },
+      {
+        "text": "Perfect. I want a safe job",
+        "weights": { "risk": -3, "outdoors": -1, "hands": -1 }
       }
     ]
   }
