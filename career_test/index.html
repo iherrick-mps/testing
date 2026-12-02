@@ -93,10 +93,22 @@ const MBTI_NAMES = {
 // ─────────────────────────────────────────────────────────────────────────────
 async function init() {
   try {
+    // always check with the server (a copy cached during a GitHub Pages update can be broken),
+    // and try once more before giving up
+    const getJSON = async (f, tries = 2) => {
+      try {
+        const r = await fetch(f, { cache: 'no-cache' });
+        if (!r.ok) throw new Error(`${f}: ${r.status}`);
+        return JSON.parse(await r.text());
+      } catch (e) {
+        if (tries > 1) { await new Promise(ok => setTimeout(ok, 1500)); return getJSON(f + (f.includes('?') ? '' : '?r=' + Date.now()), tries - 1); }
+        throw new Error(`${f.split('?')[0]} (${e.message})`);
+      }
+    };
     const [qData, cData, fData] = await Promise.all([
-      fetch('questions.json').then(r => r.json()),
-      fetch('careers.json').then(r => r.json()),
-      fetch('fields.json').then(r => r.json()),
+      getJSON('questions.json'),
+      getJSON('careers.json'),
+      getJSON('fields.json'),
     ]);
 
     QUESTIONS = qData;
@@ -128,7 +140,7 @@ async function init() {
     if (saved && answers.some(a => a !== null)) showToast(`welcome back! you're on question ${current + 1}`);
   } catch (err) {
     document.getElementById('loading').textContent =
-      `Failed to load data: ${err.message}. Make sure all JSON files are in the same folder as index.html.`;
+      `The test didn't load. Wait a minute, then press Ctrl + Shift + R to reload. (Problem: ${err.message})`;
     console.error(err);
   }
 }
