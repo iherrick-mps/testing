@@ -471,6 +471,10 @@
       {
         "text": "Learning why materials act the way they do sounds fun",
         "weights": { "S": 1, "eng": 1, "mat": 1 }
+      },
+      {
+        "text": "Flying drones and building planes sounds fun",
+        "weights": { "aero": 3, "eng": 1, "hands": 1 }
       }
     ]
   },
@@ -641,6 +645,10 @@
       {
         "text": "I'd study working with wood and metal",
         "weights": { "trade": 3, "hands": 2, "school": -1 }
+      },
+      {
+        "text": "I'd study how planes and rockets fly",
+        "weights": { "aero": 3, "eng": 1, "school": 2 }
       }
     ]
   },

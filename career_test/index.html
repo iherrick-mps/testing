@@ -258,8 +258,8 @@ function calcScores() {
 //  (S/N come from 19 questions, E/I from 7–8) are scaled by their own range.
 // ─────────────────────────────────────────────────────────────────────────────
 let RANGE = null;
-const INTEREST_WEIGHT = 12;   // how much the "what do you like?" answers count
-const INTEREST_FLOOR  = 20;   // so a small interest can't max out from one answer
+const INTEREST_WEIGHT = 16;   // how much the "what do you like?" answers count
+const INTEREST_FLOOR  = 12;   // so a small interest can't max out from one answer
 
 function ranges() {
   if (RANGE) return RANGE;
@@ -371,37 +371,95 @@ function scoreJob(job, s, mbti) {
 //  WHY THIS JOB — generates 1–3 plain-English reasons for a match
 // ─────────────────────────────────────────────────────────────────────────────
 function whyJob(job, s, mbti) {
+  // short reasons a middle schooler can read (2026-12 rewrite); interests first, since they matter most
+  const tags = job.tags || [];
   const reasons = [];
-  if (s.money   >= 10 && job.money   >= 4) reasons.push("strong earning potential aligns with your priority on pay");
-  if (s.impact  >= 8  && job.impact  >= 3) reasons.push("meaningful positive impact matches what you said matters to you");
-  if (s.harm_ok <= 2  && job.harm_ok <= 1) reasons.push("low ethical concerns match your values");
-  if (s.harm_ok >= 8  && job.harm_ok >= 3) reasons.push("you indicated comfort with ethically complex work, which this field involves");
-  if (s.outdoors >= 8 && job.outdoors >= 3) reasons.push("physical and outdoor work matches your preference");
-  if (s.outdoors <= 2 && job.outdoors <= 1) reasons.push("minimal outdoor/field requirements suit your preference for controlled environments");
-  if (s.hours   >= 8  && job.hours   >= 3) reasons.push("you're comfortable with demanding hours, which is common in this role");
-  if (s.hands   >= 8  && job.hands   >= 3) reasons.push("strong hands-on, physical component matches your working style");
-  if (s.hands   <= 2  && job.hands   <= 1) reasons.push("abstract, non-physical work suits your style");
-  if (s.creative >= 8 && job.creative >= 4) reasons.push("high need for novelty and original thinking matches this role's creative demands");
-  if (s.creative <= 2 && job.creative <= 1) reasons.push("you prefer executing proven methods — this role rewards exactly that");
-  if (s.cool    >= 6  && job.cool    >= 4) reasons.push("this is a job that genuinely impresses people — matches your preference for cool work");
-  if (s.risk    >= 8  && job.risk    >= 3) reasons.push("you want cutting-edge, high-stakes work — this field delivers exactly that");
-  if (s.risk    <= -4 && job.risk    <= -2) reasons.push("you want a stable, proven field — this role has decades of established practice");
-  if (s.school  >= 8  && (job.school || 0) >= 3) reasons.push("you're open to advanced study — this field rewards deep academic specialization");
-  if (s.school  <= -6 && (job.school || 0) <= -2) reasons.push("you want to get to work fast without years of school — this role fits that path");
-  if (s.team    <= 2  && job.team    <= 1) reasons.push("largely independent work suits your preference for solo work");
-  if (mbti.includes('N') && job.N >= 2) reasons.push("your MBTI intuitive type aligns with the big-picture thinking this role requires");
-  if (mbti.includes('S') && job.S >= 2) reasons.push("your MBTI sensing type aligns with this role's focus on practical, concrete details");
-  if (mbti.includes('T') && job.T >= 2) reasons.push("your MBTI thinking type suits this technically rigorous field");
-  if (mbti.includes('I') && job.I >= 1) reasons.push("your introverted MBTI type fits the independent, focused work style this role rewards");
-  if (mbti.includes('E') && job.E >= 1) reasons.push("your extroverted MBTI type fits the team-heavy, client-facing nature of this role");
-  if (s.eng  >= 4 && (job.tags || []).includes('eng'))      reasons.push("your interest in engineering content lines up with this field");
-  if (s.cs   >= 4 && (job.tags || []).includes('cs'))       reasons.push("your interest in computers and coding points here");
-  if (s.trade >= 4 && (job.tags || []).includes('trade'))   reasons.push("your hands-on, trades-oriented interest is a strong fit");
-  if (s.elec >= 4 && (job.tags || []).includes('elec'))     reasons.push("your interest in electronics and circuits matches this role");
-  if (s.aero >= 4 && (job.tags || []).includes('aero'))     reasons.push("you showed strong interest in aerospace");
-  if (s.embedded >= 4 && (job.tags || []).includes('embedded')) reasons.push("you expressed interest in low-level / embedded programming");
-  if (reasons.length === 0) reasons.push("overall profile similarity across lifestyle and interest dimensions");
-  return reasons.slice(0, 3).join("; ") + ".";
+  if (s.cs   >= 4 && tags.includes('cs'))        reasons.push("you like coding and computers");
+  if (s.elec >= 4 && tags.includes('elec'))      reasons.push("you like circuits and electronics");
+  if (s.eng  >= 4 && tags.includes('eng'))       reasons.push("you like designing and building things");
+  if (s.trade >= 4 && tags.includes('trade'))    reasons.push("you like working with your hands");
+  if (s.aero >= 4 && tags.includes('aero'))      reasons.push("you like planes, rockets and flying things");
+  if (s.embedded >= 4 && tags.includes('embedded')) reasons.push("you like code that runs real machines");
+  if (s.impact  >= 8  && job.impact  >= 3) reasons.push("you want your job to help people");
+  if (s.creative >= 8 && job.creative >= 4) reasons.push("you like coming up with new ideas");
+  if (s.creative <= 2 && job.creative <= 1) reasons.push("you like doing a job really well, the same good way");
+  if (s.hands   >= 8  && job.hands   >= 3) reasons.push("you like hands-on work");
+  if (s.hands   <= 2  && job.hands   <= 1) reasons.push("you like thinking work more than physical work");
+  if (s.outdoors >= 8 && job.outdoors >= 3) reasons.push("you want to work outside");
+  if (s.outdoors <= 2 && job.outdoors <= 1) reasons.push("you'd rather work inside");
+  if (s.money   >= 10 && job.money   >= 4) reasons.push("this job pays well, and money matters to you");
+  if (s.school  >= 8  && (job.school || 0) >= 3) reasons.push("you're OK with lots of school");
+  if (s.school  <= -6 && (job.school || 0) <= -2) reasons.push("you want to start working soon, without years of college");
+  if (s.team    <= 2  && job.team    <= 1) reasons.push("you like working on your own");
+  if (s.team    >= 12 && job.team    >= 4) reasons.push("you like working on a team");
+  if (s.risk    >= 8  && job.risk    >= 3) reasons.push("you like new, exciting tech");
+  if (s.risk    <= -4 && job.risk    <= -2) reasons.push("you want a steady job that has been around a long time");
+  if (s.harm_ok <= 2  && job.harm_ok <= 1) reasons.push("this job doesn't hurt people or the planet");
+  if (s.cool    >= 6  && job.cool    >= 4) reasons.push("people think this job is cool");
+  if (mbti.includes('I') && job.I >= 1 && job.I > (job.E || 0)) reasons.push("you like quiet, focused work");
+  if (mbti.includes('E') && job.E >= 1 && job.E > (job.I || 0)) reasons.push("you get energy from people");
+  if (reasons.length === 0) reasons.push("it matches a lot of your answers");
+  const r = reasons.slice(0, 3).join(", ");
+  return r.charAt(0).toUpperCase() + r.slice(1) + ".";
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  POSTER HELP — plain words for pay and school, the real job to look up,
+//  and how the job connects to what students did in class this year (2026-12)
+// ─────────────────────────────────────────────────────────────────────────────
+function payWords(m) {
+  return ({ 1: 'under $35,000 a year', 2: '$35,000–$50,000 a year', 3: '$50,000–$75,000 a year',
+            4: '$75,000–$110,000 a year', 5: 'over $110,000 a year' })[m] || 'varies';
+}
+function schoolWords(v) {
+  v = v || 0;
+  if (v <= -3) return 'learn on the job (apprenticeship)';
+  if (v <= -1) return 'a 1–2 year trade program';
+  if (v <= 1)  return 'a 2-year college or technical program';
+  if (v === 2) return 'a 4-year college degree';
+  if (v === 3) return 'a 4-year degree, often more';
+  if (v === 4) return 'a master\'s degree (about 6 years of college)';
+  return 'a PhD (8 or more years of college)';
+}
+const CLASS_LINKS = {
+  elec:     'the circuits, LEDs and logic gates you built in class',
+  embedded: 'coding an Arduino in TinkerCAD',
+  cs:       'the coding and logic you did in class',
+  eng:      'the design, build and test steps you used in class',
+  trade:    'the hands-on building you did in class',
+  aero:     'the robots and moving machines from class',
+};
+function classLink(job) {
+  const t = (job.tags || []).find(x => CLASS_LINKS[x]);
+  return t ? CLASS_LINKS[t] : 'the problem solving you practiced in class';
+}
+const TIER_LABEL = { common: 'common job', uncommon: 'less common job', rare: 'rare job' };
+function lookupLink(job) {
+  const q = job.lookup || job.title;
+  return `<a href="https://www.onetonline.org/find/quick?s=${encodeURIComponent(q)}" target="_blank" rel="noopener">${q}</a>`;
+}
+
+// Top 10 with a mix: at least 3 common jobs and at least 3 less common or rare ones,
+// taking the best-scoring jobs of each kind (so everyone sees both mainstream and niche careers)
+function mixedTop(ranked, n = 10, minCommon = 3, minNiche = 3) {
+  const isCommon = j => j.tier === 'common';
+  const isNiche  = j => !isCommon(j);
+  let top = ranked.slice(0, n);
+  // bring in the best jobs of a kind until there are `need` of them, dropping the lowest of the other kind
+  const fill = (want, need, other, keepOther) => {
+    for (const j of ranked) {
+      if (top.filter(want).length >= need) break;
+      if (!want(j) || top.includes(j)) continue;
+      if (top.filter(other).length <= keepOther) break;
+      const drop = [...top].reverse().find(other);
+      top = top.filter(x => x !== drop).concat(j);
+    }
+  };
+  if (ranked.some(j => j.tier)) {
+    fill(isCommon, minCommon, isNiche, minNiche);
+    fill(isNiche, minNiche, isCommon, minCommon);
+  }
+  return top.sort((a, b) => b.score - a.score);
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -557,10 +615,10 @@ function showResults() {
 
     <div class="divider"></div>
     <p style="font-size:13px;font-weight:400;color:var(--color-text-secondary);margin-bottom:1rem;font-style:italic">
-      your top 10 job matches out of ${JOBS.length}. best match first.
+      your top 10 job matches out of ${JOBS.length}: a mix of common jobs and rare ones. pick one for your poster!
     </p>
 
-    ${ranked.slice(0, 10).map((j, i) => {
+    ${mixedTop(ranked).map((j, i) => {
       const pct = Math.round((j.score / globalBest) * 100);
       const rankLabel = i === 0 ? '#1 — best match' : `#${i + 1}`;
       return `
@@ -570,12 +628,18 @@ function showResults() {
           <div style="font-size:13px;font-weight:500;color:#534AB7;font-family:Georgia,serif">${pct}% match</div>
         </div>
         <div class="job-title">${j.title}</div>
-        <span class="job-field ${j.fclass}">${j.field}</span>
+        <span class="job-field ${j.fclass}">${j.field}</span>${j.tier ? ` <span class="job-field" style="background:#f3f1ea;color:#5f5a4a">${TIER_LABEL[j.tier]}</span>` : ''}
         <div style="height:4px;background:#f0eefc;border-radius:2px;margin:6px 0 10px;overflow:hidden">
           <div style="height:100%;width:${pct}%;background:#534AB7;border-radius:2px"></div>
         </div>
         <div class="job-desc">${j.desc}</div>
         <div class="job-why">Why this fits you: ${whyJob(j, s, mbti)}</div>
+        <div class="job-poster" style="margin-top:8px;font-size:13px;line-height:1.5;color:var(--color-text-secondary)">
+          <div>💵 <b>Pay:</b> about ${payWords(j.money)}</div>
+          <div>🎓 <b>School:</b> ${schoolWords(j.school)}</div>
+          <div>🔧 <b>From class:</b> uses ${classLink(j)}</div>
+          <div>🔎 <b>For your poster, look up:</b> ${lookupLink(j)}</div>
+        </div>
       </div>`;
     }).join('')}
 
@@ -629,7 +693,7 @@ function buildPayload(mbti, answers, ranked, globalBest, email) {
       if (chosen === null) return null;
       return QUESTIONS[qi].responses[chosen].text;
     }),
-    results: ranked.slice(0, 10).map(j => ({
+    results: mixedTop(ranked).map(j => ({
       title:  j.title,
       field:  j.field || '',
       pct:    Math.round((j.score / globalBest) * 100),
@@ -743,7 +807,7 @@ function roundRect(ctx, x, y, w, h, r) {
 async function exportImage(mode) {
   const mbti       = _lastMbti;
   const s          = _lastS;
-  const ranked     = _lastRanked;
+  const ranked     = _lastRanked ? mixedTop(_lastRanked) : null;  // same 10 jobs as the page
   const globalBest = _lastGlobalBest;
   if (!mbti || !ranked) { showToast('no results to export yet', true); return; }
 
