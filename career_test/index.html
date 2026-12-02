@@ -238,11 +238,61 @@ function calcScores() {
   return s;
 }
 
+// ─────────────────────────────────────────────────────────────────────────────
+//  RANGES — how many points the questions can give each trait (2026-12 scoring fix).
+//  Traits fed by many questions (hands-on: 23, risk: 19) used to max out for almost
+//  everyone, and small interests (aerospace: 7 points) could barely move a result.
+//  Every trait and interest is now scaled by its own possible range.
+// ─────────────────────────────────────────────────────────────────────────────
+let RANGE = null;
+const INTEREST_WEIGHT = 25;   // how much the "what do you like?" answers count
+const INTEREST_FLOOR  = 12;   // so a 3-point interest can't max out from one answer
+
+function ranges() {
+  if (RANGE) return RANGE;
+  RANGE = {};
+  QUESTIONS.forEach(q => {
+    const keys = new Set();
+    q.responses.forEach(r => Object.keys(r.weights).forEach(k => keys.add(k)));
+    keys.forEach(k => {
+      const vals = q.responses.map(r => r.weights[k] || 0);
+      RANGE[k] = RANGE[k] || { lo: 0, hi: 0 };
+      RANGE[k].lo += Math.min(...vals);
+      RANGE[k].hi += Math.max(...vals);
+    });
+  });
+  return RANGE;
+}
+
+// a student's raw points for a trait, on the jobs' 0–5 scale (-5–5 for signed traits)
+function trait(key, val) {
+  const r = ranges()[key] || { lo: 0, hi: 0 };
+  const v = val || 0;
+  const signed = FIELDS[key] && FIELDS[key].signed;
+  if (signed) {
+    const x = v >= 0 ? (r.hi ? 5 * v / r.hi : 0) : (r.lo ? -5 * v / r.lo : 0);
+    return Math.max(-5, Math.min(5, x));
+  }
+  return r.hi ? Math.max(0, Math.min(5, 5 * v / r.hi)) : 0;
+}
+
+// each interest from 0 to 1
+function interestLevels(s) {
+  const out = {};
+  Object.values(FIELDS).filter(f => f.type === 'tag' && f.weight > 0).forEach(f => {
+    const hi = Math.max((ranges()[f.key] || {}).hi || 0, INTEREST_FLOOR);
+    out[f.key] = Math.max(0, Math.min(1, (s[f.key] || 0) / hi));
+  });
+  return out;
+}
+
 function getMBTI(s) {
-  return (s.E >= s.I ? 'E' : 'I') +
-         (s.S >= s.N ? 'S' : 'N') +
-         (s.T >= s.F ? 'T' : 'F') +
-         (s.J >= s.P ? 'J' : 'P');
+  // compare each pair as a share of what its questions can give (S/N come from 19 questions, E/I from 7–8)
+  const share = k => (s[k] || 0) / ((ranges()[k] || {}).hi || 1);
+  return (share('E') > share('I') ? 'E' : 'I') +
+         (share('S') > share('N') ? 'S' : 'N') +
+         (share('T') > share('F') ? 'T' : 'F') +
+         (share('J') > share('P') ? 'J' : 'P');
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -258,13 +308,10 @@ function getMBTI(s) {
 function scoreJob(job, s, mbti) {
   let score = 0;
 
-  function norm(val)       { return Math.min((val || 0) / 4, 5); }
-  function normSchool(val) { return Math.max(-5, Math.min(5, (val || 0) / 4)); }
-
   // Soft dims
   const softKeys = Object.values(FIELDS).filter(f => f.type === 'soft');
   softKeys.forEach(f => {
-    const uv   = norm(s[f.key]);
+    const uv   = trait(f.key, s[f.key]);
     const diff = Math.abs(uv - (job[f.key] || 0));
     score += Math.max(-2 * f.weight, (4 - diff * 1.2) * f.weight);
   });
@@ -272,14 +319,14 @@ function scoreJob(job, s, mbti) {
   // Hard dims (excluding school, which is signed)
   const hardKeys = Object.values(FIELDS).filter(f => f.type === 'hard' && f.key !== 'school');
   hardKeys.forEach(f => {
-    const uv   = norm(s[f.key]);
+    const uv   = trait(f.key, s[f.key]);
     const diff = uv - (job[f.key] || 0);
     score += Math.max(-6, (4 - Math.abs(diff) * f.weight));
   });
 
   // School — signed hard dim
   {
-    const uv   = normSchool(s.school);
+    const uv   = trait('school', s.school);
     const jv   = job.school || 0;
     const diff = Math.abs(uv - jv);
     const w    = (FIELDS.school || { weight: 3.0 }).weight;
@@ -292,15 +339,15 @@ function scoreJob(job, s, mbti) {
     if (mbti.includes(f.key)) score += (job[f.key] || 0) * f.weight;
   });
 
-  // Interest tag boosts — capped so a single dominant tag can't flood results with one field
-  const tagKeys = Object.values(FIELDS).filter(f => f.type === 'tag' && f.weight > 0);
-  let tagBoostTotal = 0;
-  tagKeys.forEach(f => {
-    if ((job.tags || []).includes(f.key)) {
-      tagBoostTotal += Math.min((s[f.key] || 0) * f.weight, 4);
-    }
-  });
-  score += Math.min(tagBoostTotal, 8); // total tag contribution capped at 8 pts
+  // Interests — the job's strongest matching interest, compared with the student's average interest,
+  // so liking everything equally doesn't help and a clear favorite really counts
+  const lv   = interestLevels(s);
+  const keys = Object.keys(lv);
+  const mine = (job.tags || []).filter(t => t in lv);
+  if (mine.length && keys.length) {
+    const mean = keys.reduce((a, k) => a + lv[k], 0) / keys.length;
+    score += INTEREST_WEIGHT * (Math.max(...mine.map(t => lv[t])) - mean);
+  }
 
   return score;
 }
