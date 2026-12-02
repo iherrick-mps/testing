@@ -579,23 +579,43 @@
     "section": "content",
     "badge": "badge-content",
     "label": "interest",
-    "question": "Which school subject do you like most?",
+    "question": "Which class do you like best?",
     "responses": [
       {
-        "text": "Math and science",
+        "text": "Math",
+        "weights": { "eng": 2, "T": 1, "school": 2 }
+      },
+      {
+        "text": "Science",
         "weights": { "eng": 2, "N": 1, "school": 2 }
       },
       {
-        "text": "Shop class, building and fixing things",
-        "weights": { "trade": 3, "hands": 3, "school": -2 }
+        "text": "English",
+        "weights": { "creative": 1, "F": 1, "impact": 1 }
       },
       {
-        "text": "Computer science and coding",
-        "weights": { "cs": 3, "school": 1 }
+        "text": "History",
+        "weights": { "impact": 1, "N": 1, "school": 1 }
       },
       {
-        "text": "Electronics and circuits",
-        "weights": { "elec": 3, "school": 1 }
+        "text": "Band",
+        "weights": { "creative": 1, "team": 2, "E": 1 }
+      },
+      {
+        "text": "Robotics",
+        "weights": { "elec": 2, "cs": 1, "hands": 2 }
+      },
+      {
+        "text": "Art",
+        "weights": { "creative": 2, "hands": 1 }
+      },
+      {
+        "text": "Video broadcasting",
+        "weights": { "creative": 2, "cs": 1, "cool": 1, "team": 1 }
+      },
+      {
+        "text": "Spanish",
+        "weights": { "team": 1, "E": 1, "F": 1 }
       }
     ]
   },
