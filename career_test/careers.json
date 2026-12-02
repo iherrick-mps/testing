@@ -408,7 +408,6 @@
     "school": 2,
     "tags": [
       "eng",
-      "cs",
       "elec"
     ]
   },
@@ -526,7 +525,6 @@
     "P": 2,
     "school": 2,
     "tags": [
-      "eng",
       "aero",
       "elec"
     ]
@@ -1145,9 +1143,8 @@
     "P": 1,
     "school": 2,
     "tags": [
-      "cs",
-      "elec",
-      "embedded"
+      "embedded",
+      "cs"
     ]
   },
   {
@@ -1590,8 +1587,7 @@
     "school": 2,
     "tags": [
       "elec",
-      "eng",
-      "cs"
+      "eng"
     ]
   },
   {
@@ -1620,9 +1616,8 @@
     "P": 2,
     "school": 2,
     "tags": [
-      "elec",
-      "cs",
-      "embedded"
+      "embedded",
+      "cs"
     ]
   },
   {
@@ -1813,9 +1808,9 @@
     "fclass": "field-trade",
     "desc": "You're a doctor for infrastructure — using X-rays, ultrasound, and thermal cameras to find cracks and defects inside bridges, aircraft, and nuclear reactors without ever cutting into them.",
     "money": 3,
-    "impact": 3,
+    "impact": 2,
     "harm_ok": 1,
-    "outdoors": 3,
+    "outdoors": 2,
     "hours": 2,
     "hands": 4,
     "team": 1,
@@ -1832,9 +1827,7 @@
     "P": 1,
     "school": -2,
     "tags": [
-      "trade",
-      "eng",
-      "elec"
+      "trade"
     ]
   },
   {
@@ -1923,8 +1916,7 @@
     "school": 2,
     "tags": [
       "elec",
-      "cs",
-      "eng"
+      "cs"
     ]
   },
   {
@@ -1953,8 +1945,7 @@
     "P": 1,
     "school": -3,
     "tags": [
-      "trade",
-      "elec"
+      "trade"
     ]
   },
   {
@@ -2012,9 +2003,8 @@
     "P": 1,
     "school": -2,
     "tags": [
-      "elec",
-      "trade",
-      "aero"
+      "aero",
+      "elec"
     ]
   },
   {
@@ -2031,7 +2021,7 @@
     "hands": 3,
     "team": 2,
     "creative": 1,
-    "cool": 4,
+    "cool": 3,
     "risk": 1,
     "I": 1,
     "E": 0,
@@ -2041,7 +2031,7 @@
     "F": 0,
     "J": 3,
     "P": 0,
-    "school": -3,
+    "school": 0,
     "tags": [
       "trade",
       "eng"
@@ -2103,7 +2093,6 @@
     "school": 2,
     "tags": [
       "cs",
-      "elec",
       "embedded"
     ]
   },
@@ -2222,9 +2211,8 @@
     "P": 2,
     "school": 3,
     "tags": [
-      "cs",
-      "elec",
-      "embedded"
+      "embedded",
+      "cs"
     ]
   },
   {
@@ -2254,7 +2242,6 @@
     "school": 4,
     "tags": [
       "cs",
-      "elec",
       "aero"
     ]
   },
@@ -2267,7 +2254,7 @@
     "money": 4,
     "impact": 2,
     "harm_ok": 2,
-    "outdoors": 2,
+    "outdoors": 1,
     "hours": 3,
     "hands": 1,
     "team": 2,
@@ -2360,8 +2347,8 @@
     "hands": 2,
     "team": 2,
     "creative": 4,
-    "cool": 5,
-    "risk": 5,
+    "cool": 4,
+    "risk": 4,
     "I": 1,
     "E": 1,
     "S": 1,
@@ -2372,9 +2359,8 @@
     "P": 2,
     "school": 2,
     "tags": [
-      "eng",
-      "cs",
-      "aero"
+      "aero",
+      "cs"
     ]
   },
   {
@@ -2403,9 +2389,8 @@
     "P": 2,
     "school": 2,
     "tags": [
-      "eng",
-      "elec",
-      "aero"
+      "aero",
+      "elec"
     ]
   },
   {
@@ -2434,9 +2419,8 @@
     "P": 0,
     "school": -1,
     "tags": [
-      "trade",
-      "eng",
-      "aero"
+      "aero",
+      "trade"
     ]
   },
   {
@@ -2484,7 +2468,7 @@
     "team": 3,
     "creative": 2,
     "cool": 3,
-    "risk": 4,
+    "risk": 3,
     "I": 1,
     "E": 1,
     "S": 2,
@@ -2495,9 +2479,7 @@
     "P": 1,
     "school": 1,
     "tags": [
-      "eng",
-      "aero",
-      "cs"
+      "aero"
     ]
   },
   {
@@ -2526,9 +2508,7 @@
     "P": 2,
     "school": 2,
     "tags": [
-      "cs",
-      "elec",
-      "aero"
+      "cs"
     ]
   },
   {
@@ -2557,9 +2537,7 @@
     "P": 2,
     "school": 5,
     "tags": [
-      "eng",
-      "cs",
-      "elec"
+      "eng"
     ]
   },
   {
@@ -2576,8 +2554,8 @@
     "hands": 4,
     "team": 2,
     "creative": 2,
-    "cool": 5,
-    "risk": 5,
+    "cool": 3,
+    "risk": 3,
     "I": 1,
     "E": 0,
     "S": 2,
@@ -2588,8 +2566,7 @@
     "P": 1,
     "school": -1,
     "tags": [
-      "eng",
-      "elec"
+      "eng"
     ]
   },
   {
@@ -2601,7 +2578,7 @@
     "money": 4,
     "impact": 2,
     "harm_ok": 3,
-    "outdoors": 1,
+    "outdoors": 0,
     "hours": 3,
     "hands": 0,
     "team": 2,
@@ -2619,8 +2596,7 @@
     "school": 4,
     "tags": [
       "cs",
-      "aero",
-      "eng"
+      "aero"
     ]
   },
   {
@@ -2637,8 +2613,8 @@
     "hands": 3,
     "team": 2,
     "creative": 2,
-    "cool": 4,
-    "risk": 5,
+    "cool": 3,
+    "risk": 3,
     "I": 1,
     "E": 1,
     "S": 2,
@@ -2825,9 +2801,8 @@
     "P": 1,
     "school": 2,
     "tags": [
-      "eng",
-      "cs",
-      "elec"
+      "elec",
+      "eng"
     ]
   },
   {
@@ -2897,7 +2872,7 @@
     "money": 4,
     "impact": 3,
     "harm_ok": 1,
-    "outdoors": 2,
+    "outdoors": 0,
     "hours": 2,
     "hands": 1,
     "team": 3,
@@ -3134,7 +3109,7 @@
     "money": 5,
     "impact": 3,
     "harm_ok": 1,
-    "outdoors": 1,
+    "outdoors": 0,
     "hours": 3,
     "hands": 1,
     "team": 3,
@@ -3242,7 +3217,6 @@
     "school": 3,
     "tags": [
       "elec",
-      "cs",
       "eng"
     ]
   },
@@ -3392,8 +3366,7 @@
     "school": 4,
     "tags": [
       "eng",
-      "elec",
-      "cs"
+      "elec"
     ]
   },
   {
@@ -3481,9 +3454,8 @@
     "P": 2,
     "school": 3,
     "tags": [
-      "elec",
-      "cs",
-      "eng"
+      "eng",
+      "elec"
     ]
   },
   {
@@ -3691,9 +3663,8 @@
     "P": 1,
     "school": 3,
     "tags": [
-      "elec",
-      "cs",
-      "embedded"
+      "embedded",
+      "elec"
     ]
   },
   {
@@ -3870,8 +3841,6 @@
     "school": 3,
     "tags": [
       "eng",
-      "elec",
-      "trade",
       "cs"
     ]
   },
@@ -3973,10 +3942,10 @@
     "money": 2,
     "impact": 4,
     "harm_ok": 0,
-    "outdoors": 3,
+    "outdoors": 0,
     "hours": 2,
-    "hands": 3,
-    "team": 5,
+    "hands": 1,
+    "team": 4,
     "creative": 2,
     "cool": 1,
     "risk": -2,
@@ -4214,8 +4183,8 @@
     "hours": 3,
     "hands": 5,
     "team": 3,
-    "creative": 5,
-    "cool": 5,
+    "creative": 4,
+    "cool": 3,
     "risk": 3,
     "I": 0,
     "E": 2,
@@ -4271,7 +4240,7 @@
     "harm_ok": 1,
     "outdoors": 1,
     "hours": 3,
-    "hands": 2,
+    "hands": 1,
     "team": 2,
     "creative": 3,
     "cool": 4,
@@ -4287,7 +4256,6 @@
     "school": 4,
     "tags": [
       "cs",
-      "eng",
       "elec"
     ]
   },
@@ -4347,7 +4315,6 @@
     "school": 4,
     "tags": [
       "elec",
-      "cs",
       "embedded"
     ]
   },
@@ -4466,7 +4433,6 @@
     "school": 5,
     "tags": [
       "elec",
-      "cs",
       "embedded"
     ]
   },

@@ -277,9 +277,15 @@ function ranges() {
   return RANGE;
 }
 
-// a student's raw points for a trait, on the jobs' scale (the original ÷4 scale; school is signed)
+// a student's raw points for a trait, on the jobs' scale (the original ÷4 scale; school is signed).
+// Hands-on is fed by 23 questions, so on ÷4 nearly everyone looked very hands-on and desk jobs lost
+// for almost every student (2026-12 audit); it is scaled by its own possible range instead.
 function trait(key, val) {
   if (key === 'school') return Math.max(-5, Math.min(5, (val || 0) / 4));
+  if (key === 'hands') {
+    const hi = (ranges().hands || {}).hi || 20;
+    return Math.max(0, Math.min(5, 5 * (val || 0) / hi));
+  }
   return Math.min((val || 0) / 4, 5);
 }
 
