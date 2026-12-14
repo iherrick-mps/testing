@@ -380,6 +380,8 @@ function whyJob(job, s, mbti) {
   if (s.trade >= 4 && tags.includes('trade'))    reasons.push("you like working with your hands");
   if (s.aero >= 4 && tags.includes('aero'))      reasons.push("you like planes, rockets and flying things");
   if (s.embedded >= 4 && tags.includes('embedded')) reasons.push("you like code that runs real machines");
+  if (s.med  >= 4 && tags.includes('med'))       reasons.push("you like health and the human body");
+  if (s.biz  >= 4 && tags.includes('biz'))       reasons.push("you like money and business");
   if (s.impact  >= 8  && job.impact  >= 3) reasons.push("you want your job to help people");
   if (s.creative >= 8 && job.creative >= 4) reasons.push("you like coming up with new ideas");
   if (s.creative <= 2 && job.creative <= 1) reasons.push("you like doing a job really well, the same good way");

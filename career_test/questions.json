@@ -8,19 +8,27 @@
     "responses": [
       {
         "text": "On a free day, I stay home alone and build something",
-        "weights": { "I": 2 }
+        "weights": {
+          "I": 2
+        }
       },
       {
         "text": "On a free day, I hang out with a few close friends",
-        "weights": { "I": 1 }
+        "weights": {
+          "I": 1
+        }
       },
       {
         "text": "On a free day, I go out and meet new people",
-        "weights": { "E": 2 }
+        "weights": {
+          "E": 2
+        }
       },
       {
         "text": "On a free day, I have alone time, then see friends",
-        "weights": { "E": 1 }
+        "weights": {
+          "E": 1
+        }
       }
     ]
   },
@@ -33,19 +41,28 @@
     "responses": [
       {
         "text": "I solve problems with facts, one step at a time",
-        "weights": { "S": 2 }
+        "weights": {
+          "S": 2
+        }
       },
       {
         "text": "I solve problems by looking for patterns and the big picture",
-        "weights": { "N": 2 }
+        "weights": {
+          "N": 2
+        }
       },
       {
         "text": "I solve problems by going with my gut, then checking",
-        "weights": { "F": 1, "N": 1 }
+        "weights": {
+          "F": 1,
+          "N": 1
+        }
       },
       {
         "text": "I solve problems by trying different ways until one works",
-        "weights": { "P": 1 }
+        "weights": {
+          "P": 1
+        }
       }
     ]
   },
@@ -58,19 +75,27 @@
     "responses": [
       {
         "text": "I make choices by listing the good and bad parts",
-        "weights": { "T": 2 }
+        "weights": {
+          "T": 2
+        }
       },
       {
         "text": "I make choices with my gut or what is fair to people",
-        "weights": { "F": 2 }
+        "weights": {
+          "F": 2
+        }
       },
       {
         "text": "I make a plan and stick to it",
-        "weights": { "J": 2 }
+        "weights": {
+          "J": 2
+        }
       },
       {
         "text": "I wait to choose until I have to",
-        "weights": { "P": 2 }
+        "weights": {
+          "P": 2
+        }
       }
     ]
   },
@@ -83,19 +108,29 @@
     "responses": [
       {
         "text": "I start a project with a clear plan and steps",
-        "weights": { "J": 2, "S": 1 }
+        "weights": {
+          "J": 2,
+          "S": 1
+        }
       },
       {
         "text": "I jump into a project and figure it out as I go",
-        "weights": { "P": 2 }
+        "weights": {
+          "P": 2
+        }
       },
       {
         "text": "I start a project by seeing the big picture first",
-        "weights": { "N": 2 }
+        "weights": {
+          "N": 2
+        }
       },
       {
         "text": "I start a project by getting my tools and supplies",
-        "weights": { "S": 2, "J": 1 }
+        "weights": {
+          "S": 2,
+          "J": 1
+        }
       }
     ]
   },
@@ -108,19 +143,27 @@
     "responses": [
       {
         "text": "Being with people all day makes me tired",
-        "weights": { "I": 2 }
+        "weights": {
+          "I": 2
+        }
       },
       {
         "text": "Being with people all day depends on who they are",
-        "weights": { "E": 1 }
+        "weights": {
+          "E": 1
+        }
       },
       {
         "text": "Being with people all day doesn't change my energy",
-        "weights": { "I": 1 }
+        "weights": {
+          "I": 1
+        }
       },
       {
         "text": "Being with people all day gives me energy",
-        "weights": { "E": 2 }
+        "weights": {
+          "E": 2
+        }
       }
     ]
   },
@@ -133,19 +176,27 @@
     "responses": [
       {
         "text": "Money doesn't matter much to me",
-        "weights": { "money": 0 }
+        "weights": {
+          "money": 0
+        }
       },
       {
         "text": "I want enough money, but I'd take less for work I love",
-        "weights": { "money": 1 }
+        "weights": {
+          "money": 1
+        }
       },
       {
         "text": "Money matters a lot to me, but it's not everything",
-        "weights": { "money": 3 }
+        "weights": {
+          "money": 3
+        }
       },
       {
         "text": "I want to make as much money as I can",
-        "weights": { "money": 4 }
+        "weights": {
+          "money": 4
+        }
       }
     ]
   },
@@ -158,19 +209,27 @@
     "responses": [
       {
         "text": "I would never take a job that harms people, even for more pay",
-        "weights": { "harm_ok": 0 }
+        "weights": {
+          "harm_ok": 0
+        }
       },
       {
         "text": "A job that harms people would not feel good",
-        "weights": { "harm_ok": 1 }
+        "weights": {
+          "harm_ok": 1
+        }
       },
       {
         "text": "I could take a job that harms people if the pay is really high",
-        "weights": { "harm_ok": 3 }
+        "weights": {
+          "harm_ok": 3
+        }
       },
       {
         "text": "A job that harms people doesn't bother me",
-        "weights": { "harm_ok": 4 }
+        "weights": {
+          "harm_ok": 4
+        }
       }
     ]
   },
@@ -183,19 +242,27 @@
     "responses": [
       {
         "text": "Helping the world doesn't matter much in my job",
-        "weights": { "impact": 0 }
+        "weights": {
+          "impact": 0
+        }
       },
       {
         "text": "Helping the world would be nice, but I don't need it",
-        "weights": { "impact": 2 }
+        "weights": {
+          "impact": 2
+        }
       },
       {
         "text": "Helping the world is very important in my job",
-        "weights": { "impact": 5 }
+        "weights": {
+          "impact": 5
+        }
       },
       {
         "text": "Helping the world is the whole point of my job",
-        "weights": { "impact": 8 }
+        "weights": {
+          "impact": 8
+        }
       }
     ]
   },
@@ -208,19 +275,34 @@
     "responses": [
       {
         "text": "I'd sit at a desk all day for more money",
-        "weights": { "money": 3, "outdoors": -1, "hands": -1 }
+        "weights": {
+          "money": 3,
+          "outdoors": -1,
+          "hands": -1
+        }
       },
       {
         "text": "More money at a desk, but I want some change in my day",
-        "weights": { "money": 2, "outdoors": 1 }
+        "weights": {
+          "money": 2,
+          "outdoors": 1
+        }
       },
       {
         "text": "I'd work with my hands, even for less money",
-        "weights": { "outdoors": 2, "hands": 1, "money": 1 }
+        "weights": {
+          "outdoors": 2,
+          "hands": 1,
+          "money": 1
+        }
       },
       {
         "text": "I'd work with my hands. I could not sit at a desk all day",
-        "weights": { "outdoors": 3, "hands": 2, "money": -1 }
+        "weights": {
+          "outdoors": 3,
+          "hands": 2,
+          "money": -1
+        }
       }
     ]
   },
@@ -233,19 +315,27 @@
     "responses": [
       {
         "text": "Long work hours are a deal breaker for me",
-        "weights": { "hours": 0 }
+        "weights": {
+          "hours": 0
+        }
       },
       {
         "text": "I want the same work hours every day",
-        "weights": { "hours": 1 }
+        "weights": {
+          "hours": 1
+        }
       },
       {
         "text": "Long hours are OK sometimes, but I want a life outside work",
-        "weights": { "hours": 2 }
+        "weights": {
+          "hours": 2
+        }
       },
       {
         "text": "I'll work long hours. Whatever it takes",
-        "weights": { "hours": 4 }
+        "weights": {
+          "hours": 4
+        }
       }
     ]
   },
@@ -258,19 +348,31 @@
     "responses": [
       {
         "text": "I want to work outside or on a building site",
-        "weights": { "outdoors": 4, "hands": 3 }
+        "weights": {
+          "outdoors": 4,
+          "hands": 3
+        }
       },
       {
         "text": "I want to work in a shop or lab, using my hands",
-        "weights": { "hands": 4, "outdoors": 1 }
+        "weights": {
+          "hands": 4,
+          "outdoors": 1
+        }
       },
       {
         "text": "I want to work in an office, thinking and designing",
-        "weights": { "hands": 0, "outdoors": 0 }
+        "weights": {
+          "hands": 0,
+          "outdoors": 0
+        }
       },
       {
         "text": "I want to work in a mix of places",
-        "weights": { "hands": 2, "outdoors": 2 }
+        "weights": {
+          "hands": 2,
+          "outdoors": 2
+        }
       }
     ]
   },
@@ -283,19 +385,31 @@
     "responses": [
       {
         "text": "I like to work alone, all the time",
-        "weights": { "team": 0, "I": 2 }
+        "weights": {
+          "team": 0,
+          "I": 2
+        }
       },
       {
         "text": "I like to work mostly alone, with a team sometimes",
-        "weights": { "team": 1, "I": 1 }
+        "weights": {
+          "team": 1,
+          "I": 1
+        }
       },
       {
         "text": "I like a team, but with my own jobs to do",
-        "weights": { "team": 2, "E": 1 }
+        "weights": {
+          "team": 2,
+          "E": 1
+        }
       },
       {
         "text": "I like to work with a team as much as I can",
-        "weights": { "team": 3, "E": 2 }
+        "weights": {
+          "team": 3,
+          "E": 2
+        }
       }
     ]
   },
@@ -308,19 +422,31 @@
     "responses": [
       {
         "text": "I would not work far from home for weeks",
-        "weights": { "outdoors": -1, "hours": -1 }
+        "weights": {
+          "outdoors": -1,
+          "hours": -1
+        }
       },
       {
         "text": "I'd work far from home for a short time, not long",
-        "weights": { "hours": 1 }
+        "weights": {
+          "hours": 1
+        }
       },
       {
         "text": "I'd work far from home if the pay is good",
-        "weights": { "hours": 2, "money": 1 }
+        "weights": {
+          "hours": 2,
+          "money": 1
+        }
       },
       {
         "text": "Working far from home sounds exciting",
-        "weights": { "outdoors": 2, "hours": 2, "risk": 1 }
+        "weights": {
+          "outdoors": 2,
+          "hours": 2,
+          "risk": 1
+        }
       }
     ]
   },
@@ -333,19 +459,31 @@
     "responses": [
       {
         "text": "I want a safe, steady job",
-        "weights": { "J": 2, "risk": -3 }
+        "weights": {
+          "J": 2,
+          "risk": -3
+        }
       },
       {
         "text": "I'd take a little job risk for more reward",
-        "weights": { "J": 1, "risk": -1 }
+        "weights": {
+          "J": 1,
+          "risk": -1
+        }
       },
       {
         "text": "I'm OK with a risky job if the reward is big",
-        "weights": { "P": 1, "risk": 1 }
+        "weights": {
+          "P": 1,
+          "risk": 1
+        }
       },
       {
         "text": "I like jobs that change a lot",
-        "weights": { "P": 2, "risk": 2 }
+        "weights": {
+          "P": 2,
+          "risk": 2
+        }
       }
     ]
   },
@@ -358,19 +496,31 @@
     "responses": [
       {
         "text": "I'd be proudest of how much skill my job takes",
-        "weights": { "T": 1, "S": 1, "creative": -1 }
+        "weights": {
+          "T": 1,
+          "S": 1,
+          "creative": -1
+        }
       },
       {
         "text": "I'd be proudest that my job helps people or the planet",
-        "weights": { "impact": 2, "F": 1 }
+        "weights": {
+          "impact": 2,
+          "F": 1
+        }
       },
       {
         "text": "I'd be proudest of how much my job pays",
-        "weights": { "money": 2 }
+        "weights": {
+          "money": 2
+        }
       },
       {
         "text": "I'd be proudest of how creative my work is",
-        "weights": { "creative": 2, "N": 1 }
+        "weights": {
+          "creative": 2,
+          "N": 1
+        }
       }
     ]
   },
@@ -383,19 +533,27 @@
     "responses": [
       {
         "text": "After high school, I want little or no more school",
-        "weights": { "school": -4 }
+        "weights": {
+          "school": -4
+        }
       },
       {
         "text": "After high school, I want a short trade program (1 to 2 years)",
-        "weights": { "school": -2 }
+        "weights": {
+          "school": -2
+        }
       },
       {
         "text": "After high school, I want 4 years of college",
-        "weights": { "school": 2 }
+        "weights": {
+          "school": 2
+        }
       },
       {
         "text": "After high school, I want as much school as it takes",
-        "weights": { "school": 4 }
+        "weights": {
+          "school": 4
+        }
       }
     ]
   },
@@ -408,19 +566,30 @@
     "responses": [
       {
         "text": "I'd pick 6 years of college. I like learning one subject deeply",
-        "weights": { "school": 4, "N": 1 }
+        "weights": {
+          "school": 4,
+          "N": 1
+        }
       },
       {
         "text": "I'd pick 6 years of college. More school opens more doors",
-        "weights": { "school": 2 }
+        "weights": {
+          "school": 2
+        }
       },
       {
         "text": "I'd pick 6 months of training and start working",
-        "weights": { "school": -2 }
+        "weights": {
+          "school": -2
+        }
       },
       {
         "text": "I'd pick 6 months of training. I learn best with my hands",
-        "weights": { "school": -3, "hands": 1, "S": 1 }
+        "weights": {
+          "school": -3,
+          "hands": 1,
+          "S": 1
+        }
       }
     ]
   },
@@ -433,19 +602,32 @@
     "responses": [
       {
         "text": "I like set work hours",
-        "weights": { "hours": 3, "J": 2 }
+        "weights": {
+          "hours": 3,
+          "J": 2
+        }
       },
       {
         "text": "Set work hours are fine if the work is fun",
-        "weights": { "hours": 2, "J": 1 }
+        "weights": {
+          "hours": 2,
+          "J": 1
+        }
       },
       {
         "text": "I want a little choice in when I work",
-        "weights": { "hours": 1, "P": 1 }
+        "weights": {
+          "hours": 1,
+          "P": 1
+        }
       },
       {
         "text": "I want to choose my own work hours and place",
-        "weights": { "hours": 0, "P": 2, "team": 0 }
+        "weights": {
+          "hours": 0,
+          "P": 2,
+          "team": 0
+        }
       }
     ]
   },
@@ -458,23 +640,54 @@
     "responses": [
       {
         "text": "Building machines or buildings sounds fun",
-        "weights": { "hands": 2, "eng": 2 }
+        "weights": {
+          "hands": 2,
+          "eng": 2
+        }
       },
       {
         "text": "Writing code and making apps sounds fun",
-        "weights": { "cs": 2 }
+        "weights": {
+          "cs": 2
+        }
       },
       {
         "text": "Fixing machines out in the world sounds fun",
-        "weights": { "hands": 2, "trade": 2 }
+        "weights": {
+          "hands": 2,
+          "trade": 2
+        }
       },
       {
         "text": "Learning why materials act the way they do sounds fun",
-        "weights": { "S": 1, "eng": 1, "mat": 1 }
+        "weights": {
+          "S": 1,
+          "eng": 1,
+          "mat": 1
+        }
       },
       {
         "text": "Flying drones and building planes sounds fun",
-        "weights": { "aero": 3, "eng": 1, "hands": 1 }
+        "weights": {
+          "aero": 3,
+          "eng": 1,
+          "hands": 1
+        }
+      },
+      {
+        "text": "Making new tools that help doctors sounds fun",
+        "weights": {
+          "med": 3,
+          "impact": 1
+        }
+      },
+      {
+        "text": "Starting my own business sounds fun",
+        "weights": {
+          "biz": 3,
+          "money": 1,
+          "creative": 1
+        }
       }
     ]
   },
@@ -487,19 +700,34 @@
     "responses": [
       {
         "text": "When a robot breaks, I check the code first",
-        "weights": { "cs": 2, "T": 1 }
+        "weights": {
+          "cs": 2,
+          "T": 1
+        }
       },
       {
         "text": "When a robot breaks, I check the parts first",
-        "weights": { "hands": 2, "S": 1, "trade": 1 }
+        "weights": {
+          "hands": 2,
+          "S": 1,
+          "trade": 1
+        }
       },
       {
         "text": "When a robot breaks, I check code and parts to find the problem",
-        "weights": { "T": 1, "S": 1, "eng": 1 }
+        "weights": {
+          "T": 1,
+          "S": 1,
+          "eng": 1
+        }
       },
       {
         "text": "When a robot breaks, I think of a new way to build it",
-        "weights": { "N": 2, "creative": 1, "eng": 1 }
+        "weights": {
+          "N": 2,
+          "creative": 1,
+          "eng": 1
+        }
       }
     ]
   },
@@ -512,19 +740,47 @@
     "responses": [
       {
         "text": "Rockets, planes and space are most exciting",
-        "weights": { "aero": 3, "eng": 2, "risk": 2 }
+        "weights": {
+          "aero": 3,
+          "eng": 2,
+          "risk": 2
+        }
       },
       {
         "text": "Building trades, like welding and woodwork, are most exciting",
-        "weights": { "trade": 3, "hands": 2, "risk": -1 }
+        "weights": {
+          "trade": 3,
+          "hands": 2,
+          "risk": -1
+        }
       },
       {
         "text": "Computers, apps and AI are most exciting",
-        "weights": { "cs": 3, "risk": 1 }
+        "weights": {
+          "cs": 3,
+          "risk": 1
+        }
       },
       {
         "text": "Electronics, like circuits and tiny computers, are most exciting",
-        "weights": { "elec": 3, "hands": 1 }
+        "weights": {
+          "elec": 3,
+          "hands": 1
+        }
+      },
+      {
+        "text": "Health, medicine and the human body are most exciting",
+        "weights": {
+          "med": 3,
+          "impact": 1
+        }
+      },
+      {
+        "text": "Money, business and the stock market are most exciting",
+        "weights": {
+          "biz": 3,
+          "money": 2
+        }
       }
     ]
   },
@@ -537,19 +793,33 @@
     "responses": [
       {
         "text": "I'd be proud to build a bridge or car lots of people use",
-        "weights": { "eng": 2, "impact": 1, "hands": 1 }
+        "weights": {
+          "eng": 2,
+          "impact": 1,
+          "hands": 1
+        }
       },
       {
         "text": "I'd be proud to build an app millions of people use",
-        "weights": { "cs": 2, "impact": 1 }
+        "weights": {
+          "cs": 2,
+          "impact": 1
+        }
       },
       {
         "text": "I'd be proud to make something from wood or metal by hand",
-        "weights": { "trade": 2, "hands": 3, "creative": 1 }
+        "weights": {
+          "trade": 2,
+          "hands": 3,
+          "creative": 1
+        }
       },
       {
         "text": "I'd be proud to build a circuit board for something important",
-        "weights": { "elec": 2, "hands": 1 }
+        "weights": {
+          "elec": 2,
+          "hands": 1
+        }
       }
     ]
   },
@@ -562,19 +832,48 @@
     "responses": [
       {
         "text": "I'd follow someone who builds rockets or planes",
-        "weights": { "aero": 3, "eng": 2, "risk": 2 }
+        "weights": {
+          "aero": 3,
+          "eng": 2,
+          "risk": 2
+        }
       },
       {
         "text": "I'd follow a welder or electrician on a big building site",
-        "weights": { "trade": 3, "hands": 3, "elec": 1 }
+        "weights": {
+          "trade": 3,
+          "hands": 3,
+          "elec": 1
+        }
       },
       {
         "text": "I'd follow someone who writes code at a tech company",
-        "weights": { "cs": 3 }
+        "weights": {
+          "cs": 3
+        }
       },
       {
         "text": "I'd follow someone who designs new electronics",
-        "weights": { "elec": 3, "eng": 1 }
+        "weights": {
+          "elec": 3,
+          "eng": 1
+        }
+      },
+      {
+        "text": "I'd follow someone who builds medical tools at a hospital",
+        "weights": {
+          "med": 3,
+          "eng": 1,
+          "impact": 1
+        }
+      },
+      {
+        "text": "I'd follow someone who runs a business or trades stocks",
+        "weights": {
+          "biz": 3,
+          "money": 1,
+          "E": 1
+        }
       }
     ]
   },
@@ -587,39 +886,75 @@
     "responses": [
       {
         "text": "Math is my favorite class",
-        "weights": { "eng": 2, "T": 1, "school": 2 }
+        "weights": {
+          "eng": 2,
+          "T": 1,
+          "school": 2
+        }
       },
       {
         "text": "Science is my favorite class",
-        "weights": { "eng": 2, "N": 1, "school": 2 }
+        "weights": {
+          "eng": 2,
+          "N": 1,
+          "school": 2
+        }
       },
       {
         "text": "English is my favorite class",
-        "weights": { "creative": 1, "F": 1, "impact": 1 }
+        "weights": {
+          "creative": 1,
+          "F": 1,
+          "impact": 1
+        }
       },
       {
         "text": "History is my favorite class",
-        "weights": { "impact": 1, "N": 1, "school": 1 }
+        "weights": {
+          "impact": 1,
+          "N": 1,
+          "school": 1
+        }
       },
       {
         "text": "Band is my favorite class",
-        "weights": { "creative": 1, "team": 2, "E": 1 }
+        "weights": {
+          "creative": 1,
+          "team": 2,
+          "E": 1
+        }
       },
       {
         "text": "Robotics is my favorite class",
-        "weights": { "elec": 2, "cs": 1, "hands": 2 }
+        "weights": {
+          "elec": 2,
+          "cs": 1,
+          "hands": 2
+        }
       },
       {
         "text": "Art is my favorite class",
-        "weights": { "creative": 2, "hands": 1 }
+        "weights": {
+          "creative": 2,
+          "hands": 1
+        }
       },
       {
         "text": "Video broadcasting is my favorite class",
-        "weights": { "creative": 2, "cs": 1, "cool": 1, "team": 1 }
+        "weights": {
+          "creative": 2,
+          "cs": 1,
+          "cool": 1,
+          "team": 1
+        }
       },
       {
         "text": "Spanish is my favorite class",
-        "weights": { "team": 1, "E": 1, "F": 1 }
+        "weights": {
+          "team": 1,
+          "E": 1,
+          "F": 1
+        }
       }
     ]
   },
@@ -632,23 +967,57 @@
     "responses": [
       {
         "text": "I'd study how buildings and bridges stay up",
-        "weights": { "eng": 3, "S": 1, "school": 2 }
+        "weights": {
+          "eng": 3,
+          "S": 1,
+          "school": 2
+        }
       },
       {
         "text": "I'd study computers and coding",
-        "weights": { "cs": 3, "N": 1, "school": 1 }
+        "weights": {
+          "cs": 3,
+          "N": 1,
+          "school": 1
+        }
       },
       {
         "text": "I'd study electric circuits",
-        "weights": { "elec": 3, "T": 1, "school": 1 }
+        "weights": {
+          "elec": 3,
+          "T": 1,
+          "school": 1
+        }
       },
       {
         "text": "I'd study working with wood and metal",
-        "weights": { "trade": 3, "hands": 2, "school": -1 }
+        "weights": {
+          "trade": 3,
+          "hands": 2,
+          "school": -1
+        }
       },
       {
         "text": "I'd study how planes and rockets fly",
-        "weights": { "aero": 3, "eng": 1, "school": 2 }
+        "weights": {
+          "aero": 3,
+          "eng": 1,
+          "school": 2
+        }
+      },
+      {
+        "text": "I'd study how the human body works",
+        "weights": {
+          "med": 3,
+          "school": 2
+        }
+      },
+      {
+        "text": "I'd study money and how businesses grow",
+        "weights": {
+          "biz": 3,
+          "T": 1
+        }
       }
     ]
   },
@@ -661,19 +1030,35 @@
     "responses": [
       {
         "text": "Building things nobody thought could be built sounds coolest",
-        "weights": { "eng": 2, "aero": 1, "risk": 2 }
+        "weights": {
+          "eng": 2,
+          "aero": 1,
+          "risk": 2
+        }
       },
       {
         "text": "New tech, like AI, drones and lasers, sounds coolest",
-        "weights": { "cs": 2, "risk": 4, "N": 2 }
+        "weights": {
+          "cs": 2,
+          "risk": 4,
+          "N": 2
+        }
       },
       {
         "text": "Getting really good at a skill sounds coolest",
-        "weights": { "trade": 3, "S": 2, "hands": 2, "risk": -2 }
+        "weights": {
+          "trade": 3,
+          "S": 2,
+          "hands": 2,
+          "risk": -2
+        }
       },
       {
         "text": "Writing neat code that works well sounds coolest",
-        "weights": { "cs": 2, "T": 2 }
+        "weights": {
+          "cs": 2,
+          "T": 2
+        }
       }
     ]
   },
@@ -686,19 +1071,34 @@
     "responses": [
       {
         "text": "I want to stay away from dangerous work",
-        "weights": { "outdoors": -1, "hands": -1, "risk": -2 }
+        "weights": {
+          "outdoors": -1,
+          "hands": -1,
+          "risk": -2
+        }
       },
       {
         "text": "Dangerous work is a little scary, but I'd get used to it",
-        "weights": { "outdoors": 1 }
+        "weights": {
+          "outdoors": 1
+        }
       },
       {
         "text": "Dangerous work doesn't bother me",
-        "weights": { "harm_ok": 2, "outdoors": 1, "risk": 1 }
+        "weights": {
+          "harm_ok": 2,
+          "outdoors": 1,
+          "risk": 1
+        }
       },
       {
         "text": "Dangerous work sounds fun",
-        "weights": { "outdoors": 3, "harm_ok": 3, "risk": 3, "hands": 1 }
+        "weights": {
+          "outdoors": 3,
+          "harm_ok": 3,
+          "risk": 3,
+          "hands": 1
+        }
       }
     ]
   },
@@ -711,19 +1111,33 @@
     "responses": [
       {
         "text": "My best workday: following the same steps for a good result",
-        "weights": { "creative": -1, "S": 2, "J": 1, "risk": -1 }
+        "weights": {
+          "creative": -1,
+          "S": 2,
+          "J": 1,
+          "risk": -1
+        }
       },
       {
         "text": "My best workday: doing a clear job really well",
-        "weights": { "creative": 0, "S": 2 }
+        "weights": {
+          "creative": 0,
+          "S": 2
+        }
       },
       {
         "text": "My best workday: doing what works, with room to improve it",
-        "weights": { "creative": 2 }
+        "weights": {
+          "creative": 2
+        }
       },
       {
         "text": "My best workday: solving a problem nobody has solved",
-        "weights": { "creative": 4, "N": 2, "risk": 1 }
+        "weights": {
+          "creative": 4,
+          "N": 2,
+          "risk": 1
+        }
       }
     ]
   },
@@ -736,19 +1150,34 @@
     "responses": [
       {
         "text": "I like making things faster, cheaper or better",
-        "weights": { "T": 2, "S": 1, "eng": 1 }
+        "weights": {
+          "T": 2,
+          "S": 1,
+          "eng": 1
+        }
       },
       {
         "text": "I like helping people get along or do well",
-        "weights": { "F": 1, "impact": 1, "cs": 1 }
+        "weights": {
+          "F": 1,
+          "impact": 1,
+          "cs": 1
+        }
       },
       {
         "text": "I like fixing or building things I can touch",
-        "weights": { "hands": 2, "trade": 2 }
+        "weights": {
+          "hands": 2,
+          "trade": 2
+        }
       },
       {
         "text": "I like making things that look good and work well",
-        "weights": { "creative": 2, "N": 1, "eng": 1 }
+        "weights": {
+          "creative": 2,
+          "N": 1,
+          "eng": 1
+        }
       }
     ]
   },
@@ -761,19 +1190,31 @@
     "responses": [
       {
         "text": "I'd stay away from working outside",
-        "weights": { "outdoors": -1, "risk": -1 }
+        "weights": {
+          "outdoors": -1,
+          "risk": -1
+        }
       },
       {
         "text": "Working outside is OK if I have to",
-        "weights": { "outdoors": 1 }
+        "weights": {
+          "outdoors": 1
+        }
       },
       {
         "text": "Working outside is OK if the work matters",
-        "weights": { "outdoors": 2, "hands": 1 }
+        "weights": {
+          "outdoors": 2,
+          "hands": 1
+        }
       },
       {
         "text": "I'd love to work outside, not in an office",
-        "weights": { "outdoors": 4, "hands": 1, "risk": 1 }
+        "weights": {
+          "outdoors": 4,
+          "hands": 1,
+          "risk": 1
+        }
       }
     ]
   },
@@ -786,19 +1227,32 @@
     "responses": [
       {
         "text": "Coding a machine's chips is not for me",
-        "weights": { "elec": -1 }
+        "weights": {
+          "elec": -1
+        }
       },
       {
         "text": "Coding a machine's chips is confusing. I'd rather work with parts",
-        "weights": { "hands": 2, "trade": 1, "elec": 1 }
+        "weights": {
+          "hands": 2,
+          "trade": 1,
+          "elec": 1
+        }
       },
       {
         "text": "Coding a machine's chips is OK, but I'd rather make apps",
-        "weights": { "cs": 2 }
+        "weights": {
+          "cs": 2
+        }
       },
       {
         "text": "Coding a machine's chips sounds really cool",
-        "weights": { "embedded": 3, "elec": 1, "cs": 2, "T": 1 }
+        "weights": {
+          "embedded": 3,
+          "elec": 1,
+          "cs": 2,
+          "T": 1
+        }
       }
     ]
   },
@@ -811,19 +1265,33 @@
     "responses": [
       {
         "text": "I want to leave behind something I built that lasts",
-        "weights": { "eng": 2, "S": 1, "J": 1 }
+        "weights": {
+          "eng": 2,
+          "S": 1,
+          "J": 1
+        }
       },
       {
         "text": "I want to leave behind a cleaner, safer, fairer world",
-        "weights": { "impact": 3, "F": 1 }
+        "weights": {
+          "impact": 3,
+          "F": 1
+        }
       },
       {
         "text": "I want to leave behind something people love to use",
-        "weights": { "creative": 2, "cs": 1 }
+        "weights": {
+          "creative": 2,
+          "cs": 1
+        }
       },
       {
         "text": "I want to leave behind a skill I taught to others",
-        "weights": { "trade": 2, "S": 1, "school": -1 }
+        "weights": {
+          "trade": 2,
+          "S": 1,
+          "school": -1
+        }
       }
     ]
   },
@@ -836,19 +1304,35 @@
     "responses": [
       {
         "text": "I love building or fixing real things",
-        "weights": { "hands": 3, "trade": 2, "S": 2 }
+        "weights": {
+          "hands": 3,
+          "trade": 2,
+          "S": 2
+        }
       },
       {
         "text": "I like planning systems and solving puzzles in my head",
-        "weights": { "T": 2, "N": 1, "eng": 1 }
+        "weights": {
+          "T": 2,
+          "N": 1,
+          "eng": 1
+        }
       },
       {
         "text": "I want to know exactly how things work, deep down",
-        "weights": { "T": 2, "N": 2, "cs": 1, "school": 2 }
+        "weights": {
+          "T": 2,
+          "N": 2,
+          "cs": 1,
+          "school": 2
+        }
       },
       {
         "text": "I care most about who my work helps",
-        "weights": { "impact": 3, "F": 2 }
+        "weights": {
+          "impact": 3,
+          "F": 2
+        }
       }
     ]
   },
@@ -861,19 +1345,32 @@
     "responses": [
       {
         "text": "I don't need new ideas at work. I'd rather master one skill",
-        "weights": { "creative": -1, "S": 2, "risk": -1 }
+        "weights": {
+          "creative": -1,
+          "S": 2,
+          "risk": -1
+        }
       },
       {
         "text": "New ideas at work sometimes is enough",
-        "weights": { "creative": 1 }
+        "weights": {
+          "creative": 1
+        }
       },
       {
         "text": "I want to add my own new ideas at work",
-        "weights": { "creative": 3, "N": 1 }
+        "weights": {
+          "creative": 3,
+          "N": 1
+        }
       },
       {
         "text": "I want to invent brand-new things at work",
-        "weights": { "creative": 4, "N": 2, "risk": 1 }
+        "weights": {
+          "creative": 4,
+          "N": 2,
+          "risk": 1
+        }
       }
     ]
   },
@@ -886,19 +1383,27 @@
     "responses": [
       {
         "text": "I don't care if people think my job is cool",
-        "weights": { "cool": 0 }
+        "weights": {
+          "cool": 0
+        }
       },
       {
         "text": "It doesn't matter much if people think my job is cool",
-        "weights": { "cool": 1 }
+        "weights": {
+          "cool": 1
+        }
       },
       {
         "text": "It would be nice if people think my job is cool",
-        "weights": { "cool": 2 }
+        "weights": {
+          "cool": 2
+        }
       },
       {
         "text": "I really want people to think my job is cool",
-        "weights": { "cool": 4 }
+        "weights": {
+          "cool": 4
+        }
       }
     ]
   },
@@ -911,19 +1416,39 @@
     "responses": [
       {
         "text": "I'd most like to say: I build laser systems for the military",
-        "weights": { "cool": 4, "harm_ok": 2, "risk": 3, "elec": 1, "eng": 1 }
+        "weights": {
+          "cool": 4,
+          "harm_ok": 2,
+          "risk": 3,
+          "elec": 1,
+          "eng": 1
+        }
       },
       {
         "text": "I'd most like to say: I'm a plumber. My job is always needed",
-        "weights": { "cool": 0, "risk": -2, "trade": 2, "hands": 1, "school": -1 }
+        "weights": {
+          "cool": 0,
+          "risk": -2,
+          "trade": 2,
+          "hands": 1,
+          "school": -1
+        }
       },
       {
         "text": "I'd most like to say: I write code for a tech company",
-        "weights": { "cool": 2, "risk": 1, "cs": 1 }
+        "weights": {
+          "cool": 2,
+          "risk": 1,
+          "cs": 1
+        }
       },
       {
         "text": "I'd most like to say: I check buildings to make sure they're safe",
-        "weights": { "cool": 1, "risk": -1, "eng": 1 }
+        "weights": {
+          "cool": 1,
+          "risk": -1,
+          "eng": 1
+        }
       }
     ]
   },
@@ -936,19 +1461,32 @@
     "responses": [
       {
         "text": "I don't want a job that keeps changing. I want skills that last",
-        "weights": { "risk": -4, "S": 2, "J": 2 }
+        "weights": {
+          "risk": -4,
+          "S": 2,
+          "J": 2
+        }
       },
       {
         "text": "A job that keeps changing sounds tiring",
-        "weights": { "risk": 0, "S": 1 }
+        "weights": {
+          "risk": 0,
+          "S": 1
+        }
       },
       {
         "text": "A job that keeps changing is fine. I like to keep learning",
-        "weights": { "risk": 2 }
+        "weights": {
+          "risk": 2
+        }
       },
       {
         "text": "A job that keeps changing sounds exciting",
-        "weights": { "risk": 4, "N": 2, "P": 1 }
+        "weights": {
+          "risk": 4,
+          "N": 2,
+          "P": 1
+        }
       }
     ]
   },
@@ -961,19 +1499,37 @@
     "responses": [
       {
         "text": "At my best, I figure out how a secret machine works",
-        "weights": { "risk": 4, "cs": 1, "harm_ok": 2, "eng": 1 }
+        "weights": {
+          "risk": 4,
+          "cs": 1,
+          "harm_ok": 2,
+          "eng": 1
+        }
       },
       {
         "text": "At my best, I rebuild an old car engine",
-        "weights": { "trade": 3, "hands": 4, "S": 2, "risk": -1 }
+        "weights": {
+          "trade": 3,
+          "hands": 4,
+          "S": 2,
+          "risk": -1
+        }
       },
       {
         "text": "At my best, I make a computer program smarter and faster",
-        "weights": { "cs": 3, "risk": 3, "N": 2 }
+        "weights": {
+          "cs": 3,
+          "risk": 3,
+          "N": 2
+        }
       },
       {
         "text": "At my best, I design a famous building",
-        "weights": { "eng": 2, "creative": 4, "risk": 0 }
+        "weights": {
+          "eng": 2,
+          "creative": 4,
+          "risk": 0
+        }
       }
     ]
   },
@@ -986,19 +1542,31 @@
     "responses": [
       {
         "text": "I don't like textbooks. I learn by doing",
-        "weights": { "school": -3, "S": 2, "hands": 1 }
+        "weights": {
+          "school": -3,
+          "S": 2,
+          "hands": 1
+        }
       },
       {
         "text": "Textbooks aren't my favorite, but I can do it",
-        "weights": { "school": -1 }
+        "weights": {
+          "school": -1
+        }
       },
       {
         "text": "Textbooks are OK if they get me the job I want",
-        "weights": { "school": 2 }
+        "weights": {
+          "school": 2
+        }
       },
       {
         "text": "I love reading textbooks and learning hard ideas",
-        "weights": { "school": 4, "N": 2, "T": 1 }
+        "weights": {
+          "school": 4,
+          "N": 2,
+          "T": 1
+        }
       }
     ]
   },
@@ -1011,19 +1579,36 @@
     "responses": [
       {
         "text": "My dream path: many years of school to do science research",
-        "weights": { "school": 5, "N": 3, "risk": 2, "cs": 1, "eng": 1 }
+        "weights": {
+          "school": 5,
+          "N": 3,
+          "risk": 2,
+          "cs": 1,
+          "eng": 1
+        }
       },
       {
         "text": "My dream path: college, then an engineering job",
-        "weights": { "school": 2, "eng": 2 }
+        "weights": {
+          "school": 2,
+          "eng": 2
+        }
       },
       {
         "text": "My dream path: a 2-year trade program, then work",
-        "weights": { "school": -2, "trade": 2, "hands": 2 }
+        "weights": {
+          "school": -2,
+          "trade": 2,
+          "hands": 2
+        }
       },
       {
         "text": "My dream path: teach myself and work for myself",
-        "weights": { "school": -3, "creative": 2, "P": 2 }
+        "weights": {
+          "school": -3,
+          "creative": 2,
+          "P": 2
+        }
       }
     ]
   },
@@ -1036,19 +1621,34 @@
     "responses": [
       {
         "text": "I'd code the robot's brain",
-        "weights": { "cs": 3, "N": 2, "risk": 2 }
+        "weights": {
+          "cs": 3,
+          "N": 2,
+          "risk": 2
+        }
       },
       {
         "text": "I'd wire the robot's sensors and motors",
-        "weights": { "elec": 3, "hands": 2 }
+        "weights": {
+          "elec": 3,
+          "hands": 2
+        }
       },
       {
         "text": "I'd build the robot's body and moving parts",
-        "weights": { "trade": 2, "hands": 3, "S": 2 }
+        "weights": {
+          "trade": 2,
+          "hands": 3,
+          "S": 2
+        }
       },
       {
         "text": "I'd plan the whole robot from start to finish",
-        "weights": { "eng": 3, "N": 2, "creative": 2 }
+        "weights": {
+          "eng": 3,
+          "N": 2,
+          "creative": 2
+        }
       }
     ]
   },
@@ -1061,19 +1661,30 @@
     "responses": [
       {
         "text": "A job that keeps people alive would be too stressful",
-        "weights": { "risk": -2 }
+        "weights": {
+          "risk": -2
+        }
       },
       {
         "text": "I'd rather have a job where less is at stake",
-        "weights": { "risk": -1 }
+        "weights": {
+          "risk": -1
+        }
       },
       {
         "text": "A job that keeps people alive is serious, but I'm ready",
-        "weights": { "impact": 2, "risk": 1 }
+        "weights": {
+          "impact": 2,
+          "risk": 1
+        }
       },
       {
         "text": "I want a job that keeps people alive",
-        "weights": { "impact": 3, "risk": 2, "J": 1 }
+        "weights": {
+          "impact": 3,
+          "risk": 2,
+          "J": 1
+        }
       }
     ]
   },
@@ -1086,19 +1697,33 @@
     "responses": [
       {
         "text": "My dream job word: Builder",
-        "weights": { "hands": 2, "trade": 2, "S": 1 }
+        "weights": {
+          "hands": 2,
+          "trade": 2,
+          "S": 1
+        }
       },
       {
         "text": "My dream job word: Solver",
-        "weights": { "T": 2, "cs": 1, "eng": 1 }
+        "weights": {
+          "T": 2,
+          "cs": 1,
+          "eng": 1
+        }
       },
       {
         "text": "My dream job word: Creator",
-        "weights": { "creative": 3, "N": 2 }
+        "weights": {
+          "creative": 3,
+          "N": 2
+        }
       },
       {
         "text": "My dream job word: Protector",
-        "weights": { "impact": 3, "F": 2 }
+        "weights": {
+          "impact": 3,
+          "F": 2
+        }
       }
     ]
   },
@@ -1111,19 +1736,31 @@
     "responses": [
       {
         "text": "Meetings and teamwork every day slow me down",
-        "weights": { "team": 0, "I": 2 }
+        "weights": {
+          "team": 0,
+          "I": 2
+        }
       },
       {
         "text": "I want to check in with a team sometimes, but mostly work alone",
-        "weights": { "team": 1, "I": 1 }
+        "weights": {
+          "team": 1,
+          "I": 1
+        }
       },
       {
         "text": "I like teamwork, but I need quiet time too",
-        "weights": { "team": 2, "E": 1 }
+        "weights": {
+          "team": 2,
+          "E": 1
+        }
       },
       {
         "text": "I love meetings and teamwork every day",
-        "weights": { "team": 4, "E": 2 }
+        "weights": {
+          "team": 4,
+          "E": 2
+        }
       }
     ]
   },
@@ -1136,19 +1773,28 @@
     "responses": [
       {
         "text": "If work calls me at night, I say no. Nights are mine",
-        "weights": { "hours": 0 }
+        "weights": {
+          "hours": 0
+        }
       },
       {
         "text": "If work calls me at night, I'd feel bad, but I'd say no",
-        "weights": { "hours": 1 }
+        "weights": {
+          "hours": 1
+        }
       },
       {
         "text": "If work calls me at night, I'd help once, not every time",
-        "weights": { "hours": 2 }
+        "weights": {
+          "hours": 2
+        }
       },
       {
         "text": "If work calls me at night, I go. Work comes first",
-        "weights": { "hours": 4, "team": 2 }
+        "weights": {
+          "hours": 4,
+          "team": 2
+        }
       }
     ]
   },
@@ -1161,19 +1807,31 @@
     "responses": [
       {
         "text": "I won't work 60+ hours a week, even for lots of money",
-        "weights": { "hours": 0, "money": -1 }
+        "weights": {
+          "hours": 0,
+          "money": -1
+        }
       },
       {
         "text": "I'll work hard, but not 60+ hours a week",
-        "weights": { "hours": 2 }
+        "weights": {
+          "hours": 2
+        }
       },
       {
         "text": "I'd work 60+ hours a week for a few years if it pays off",
-        "weights": { "hours": 3, "money": 1 }
+        "weights": {
+          "hours": 3,
+          "money": 1
+        }
       },
       {
         "text": "I'd work 60+ hours a week to get ahead",
-        "weights": { "hours": 4, "money": 2, "risk": 1 }
+        "weights": {
+          "hours": 4,
+          "money": 2,
+          "risk": 1
+        }
       }
     ]
   },
@@ -1186,19 +1844,30 @@
     "responses": [
       {
         "text": "Counting on teammates to win stresses me out",
-        "weights": { "team": 0, "I": 2 }
+        "weights": {
+          "team": 0,
+          "I": 2
+        }
       },
       {
         "text": "I'd rather be in charge of my own work than count on a team",
-        "weights": { "team": 1, "I": 1 }
+        "weights": {
+          "team": 1,
+          "I": 1
+        }
       },
       {
         "text": "Counting on teammates is fine. I'm used to teams",
-        "weights": { "team": 2 }
+        "weights": {
+          "team": 2
+        }
       },
       {
         "text": "I love counting on teammates. We win together",
-        "weights": { "team": 4, "E": 1 }
+        "weights": {
+          "team": 4,
+          "E": 1
+        }
       }
     ]
   },
@@ -1211,19 +1880,27 @@
     "responses": [
       {
         "text": "A job in weapons or oil is not for me",
-        "weights": { "harm_ok": 0 }
+        "weights": {
+          "harm_ok": 0
+        }
       },
       {
         "text": "A job in weapons or oil only if I had no other choice",
-        "weights": { "harm_ok": 1 }
+        "weights": {
+          "harm_ok": 1
+        }
       },
       {
         "text": "A job in weapons or oil is fine if I believe in it",
-        "weights": { "harm_ok": 3 }
+        "weights": {
+          "harm_ok": 3
+        }
       },
       {
         "text": "A job in weapons or oil is fine. A job is a job",
-        "weights": { "harm_ok": 4 }
+        "weights": {
+          "harm_ok": 4
+        }
       }
     ]
   },
@@ -1236,19 +1913,29 @@
     "responses": [
       {
         "text": "I want to be graded on my own work",
-        "weights": { "team": 0, "I": 1 }
+        "weights": {
+          "team": 0,
+          "I": 1
+        }
       },
       {
         "text": "I want to be graded mostly on my own work",
-        "weights": { "team": 1 }
+        "weights": {
+          "team": 1
+        }
       },
       {
         "text": "I want to be graded mostly on my team's work",
-        "weights": { "team": 2 }
+        "weights": {
+          "team": 2
+        }
       },
       {
         "text": "I want to be graded as a team. We win or lose together",
-        "weights": { "team": 3, "E": 1 }
+        "weights": {
+          "team": 3,
+          "E": 1
+        }
       }
     ]
   },
@@ -1261,19 +1948,33 @@
     "responses": [
       {
         "text": "Best Friday: quiet time on a hard problem",
-        "weights": { "I": 2, "team": 0, "hours": 2 }
+        "weights": {
+          "I": 2,
+          "team": 0,
+          "hours": 2
+        }
       },
       {
         "text": "Best Friday: working fast with my team to finish",
-        "weights": { "team": 3, "E": 1, "hours": 2 }
+        "weights": {
+          "team": 3,
+          "E": 1,
+          "hours": 2
+        }
       },
       {
         "text": "Best Friday: finishing my week and going home on time",
-        "weights": { "hours": 1, "J": 1 }
+        "weights": {
+          "hours": 1,
+          "J": 1
+        }
       },
       {
         "text": "Best Friday: doing something new and different",
-        "weights": { "P": 2, "creative": 1 }
+        "weights": {
+          "P": 2,
+          "creative": 1
+        }
       }
     ]
   },
@@ -1286,19 +1987,28 @@
     "responses": [
       {
         "text": "I don't care if my job sounds impressive",
-        "weights": { "cool": 0 }
+        "weights": {
+          "cool": 0
+        }
       },
       {
         "text": "It matters a little if my job sounds impressive",
-        "weights": { "cool": 1 }
+        "weights": {
+          "cool": 1
+        }
       },
       {
         "text": "I want my job to sound interesting",
-        "weights": { "cool": 3 }
+        "weights": {
+          "cool": 3
+        }
       },
       {
         "text": "I want my job to make people say wow",
-        "weights": { "cool": 4, "money": 1 }
+        "weights": {
+          "cool": 4,
+          "money": 1
+        }
       }
     ]
   },
@@ -1311,19 +2021,28 @@
     "responses": [
       {
         "text": "I'd pick the famous job. I want people to notice",
-        "weights": { "cool": 4 }
+        "weights": {
+          "cool": 4
+        }
       },
       {
         "text": "I'd lean toward the famous job",
-        "weights": { "cool": 2 }
+        "weights": {
+          "cool": 2
+        }
       },
       {
         "text": "I'd lean toward the interesting job nobody knows",
-        "weights": { "cool": 1 }
+        "weights": {
+          "cool": 1
+        }
       },
       {
         "text": "I'd pick the interesting job nobody knows",
-        "weights": { "cool": 0, "I": 1 }
+        "weights": {
+          "cool": 0,
+          "I": 1
+        }
       }
     ]
   },
@@ -1336,19 +2055,27 @@
     "responses": [
       {
         "text": "A boring-sounding job is not for me. I want to show it off",
-        "weights": { "cool": 4 }
+        "weights": {
+          "cool": 4
+        }
       },
       {
         "text": "A boring-sounding job is OK if people notice my work a little",
-        "weights": { "cool": 2 }
+        "weights": {
+          "cool": 2
+        }
       },
       {
         "text": "A boring-sounding job is OK if the work is good",
-        "weights": { "cool": 1 }
+        "weights": {
+          "cool": 1
+        }
       },
       {
         "text": "A boring-sounding job is fine. Good work is what matters",
-        "weights": { "cool": 0 }
+        "weights": {
+          "cool": 0
+        }
       }
     ]
   },
@@ -1361,7 +2088,10 @@
     "responses": [
       {
         "text": "A safe office job sounds boring",
-        "weights": { "risk": 2, "outdoors": 1 }
+        "weights": {
+          "risk": 2,
+          "outdoors": 1
+        }
       },
       {
         "text": "Whether my job is safe doesn't matter to me",
@@ -1369,11 +2099,18 @@
       },
       {
         "text": "A safe job is good. I don't look for danger",
-        "weights": { "risk": -1, "outdoors": -1 }
+        "weights": {
+          "risk": -1,
+          "outdoors": -1
+        }
       },
       {
         "text": "A safe job sounds perfect",
-        "weights": { "risk": -3, "outdoors": -1, "hands": -1 }
+        "weights": {
+          "risk": -3,
+          "outdoors": -1,
+          "hands": -1
+        }
       }
     ]
   }

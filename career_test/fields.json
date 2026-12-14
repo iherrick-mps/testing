@@ -7,7 +7,7 @@
     "signed": false,
     "desc": "How much the student wants to work outside or on physical job sites rather than at a desk.",
     "bar_label": "outdoor work",
-    "display_range": "office \u2190 \u2192 outside & physical",
+    "display_range": "office ← → outside & physical",
     "color": "#1D9E75",
     "bar_max": 24
   },
@@ -19,7 +19,7 @@
     "signed": false,
     "desc": "How much the student wants to physically manipulate objects in the real world vs. work behind a screen.",
     "bar_label": "hands-on",
-    "display_range": "screen-only \u2190 \u2192 never use a screen",
+    "display_range": "screen-only ← → never use a screen",
     "color": "#3C3489",
     "bar_max": 24
   },
@@ -31,7 +31,7 @@
     "signed": true,
     "desc": "Combined dimension: how much the student wants cutting-edge technology AND/OR physically dangerous high-stakes work. Negative = stable and safe.",
     "bar_label": "risk / edge",
-    "display_range": "stable & safe \u2190 \u2192 dangerous & cutting-edge",
+    "display_range": "stable & safe ← → dangerous & cutting-edge",
     "color": "#993356",
     "bar_range": 20
   },
@@ -43,7 +43,7 @@
     "signed": true,
     "desc": "How much formal education the student wants. Negative = trade school or right out of high school. Positive = bachelor's through PhD+.",
     "bar_label": "schooling",
-    "display_range": "trade school \u2190 \u2192 PhD+",
+    "display_range": "trade school ← → PhD+",
     "color": "#185FA5",
     "bar_range": 20
   },
@@ -55,7 +55,7 @@
     "signed": false,
     "desc": "How comfortable the student is working in industries that may cause indirect harm (defense, oil, finance, etc.).",
     "bar_label": "ethical comfort",
-    "display_range": "strongly opposed \u2190 \u2192 fully comfortable",
+    "display_range": "strongly opposed ← → fully comfortable",
     "color": "#888780",
     "bar_max": 20
   },
@@ -67,7 +67,7 @@
     "signed": false,
     "desc": "Tolerance for long, irregular, or unpredictable work schedules.",
     "bar_label": "work hours",
-    "display_range": "strict work-life balance \u2190 \u2192 long hours fine",
+    "display_range": "strict work-life balance ← → long hours fine",
     "color": "#639922",
     "bar_max": 16
   },
@@ -79,7 +79,7 @@
     "signed": false,
     "desc": "How important it is to the student that their work visibly improves the world.",
     "bar_label": "impact",
-    "display_range": "neutral \u2190 \u2192 change the world",
+    "display_range": "neutral ← → change the world",
     "color": "#0F6E56",
     "bar_max": 24
   },
@@ -91,7 +91,7 @@
     "signed": false,
     "desc": "How much the student wants to invent and create novel solutions vs. execute proven, well-defined procedures.",
     "bar_label": "creativity",
-    "display_range": "procedure \u2190 \u2192 invention",
+    "display_range": "procedure ← → invention",
     "color": "#D85A30",
     "bar_max": 24
   },
@@ -103,7 +103,7 @@
     "signed": false,
     "desc": "How important high salary and the social status that comes with income is to the student.",
     "bar_label": "status / money",
-    "display_range": "not important \u2190 \u2192 very important",
+    "display_range": "not important ← → very important",
     "color": "#BA7517",
     "bar_max": 16
   },
@@ -115,7 +115,7 @@
     "signed": false,
     "desc": "How important it is that strangers find the student's job impressive or exciting.",
     "bar_label": "coolness",
-    "display_range": "invisible job \u2190 \u2192 impressive to others",
+    "display_range": "invisible job ← → impressive to others",
     "color": "#D4537E",
     "bar_max": 16
   },
@@ -127,7 +127,7 @@
     "signed": false,
     "desc": "Preference for collaborative team environments vs. independent solo work.",
     "bar_label": "teamwork",
-    "display_range": "solo \u2190 \u2192 collaborative",
+    "display_range": "solo ← → collaborative",
     "color": "#5DCAA5",
     "bar_max": 20
   },
@@ -137,7 +137,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI E/I axis \u2014 extroversion side"
+    "desc": "MBTI E/I axis — extroversion side"
   },
   {
     "key": "I",
@@ -145,7 +145,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI E/I axis \u2014 introversion side"
+    "desc": "MBTI E/I axis — introversion side"
   },
   {
     "key": "S",
@@ -153,7 +153,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI S/N axis \u2014 sensing side (concrete, practical)"
+    "desc": "MBTI S/N axis — sensing side (concrete, practical)"
   },
   {
     "key": "N",
@@ -161,7 +161,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI S/N axis \u2014 intuition side (big picture, abstract)"
+    "desc": "MBTI S/N axis — intuition side (big picture, abstract)"
   },
   {
     "key": "T",
@@ -169,7 +169,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI T/F axis \u2014 thinking side (logic-driven)"
+    "desc": "MBTI T/F axis — thinking side (logic-driven)"
   },
   {
     "key": "F",
@@ -177,7 +177,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI T/F axis \u2014 feeling side (values-driven)"
+    "desc": "MBTI T/F axis — feeling side (values-driven)"
   },
   {
     "key": "J",
@@ -185,7 +185,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI J/P axis \u2014 judging side (structured, decisive)"
+    "desc": "MBTI J/P axis — judging side (structured, decisive)"
   },
   {
     "key": "P",
@@ -193,7 +193,7 @@
     "type": "mbti",
     "weight": 0.6,
     "signed": false,
-    "desc": "MBTI J/P axis \u2014 perceiving side (flexible, open)"
+    "desc": "MBTI J/P axis — perceiving side (flexible, open)"
   },
   {
     "key": "eng",
@@ -244,12 +244,26 @@
     "desc": "Expressed interest in low-level programming and firmware"
   },
   {
+    "key": "med",
+    "label": "Health & Medicine Interest",
+    "type": "tag",
+    "weight": 0.25,
+    "signed": false
+  },
+  {
+    "key": "biz",
+    "label": "Money & Business Interest",
+    "type": "tag",
+    "weight": 0.25,
+    "signed": false
+  },
+  {
     "key": "travel",
     "label": "Travel Willingness",
     "type": "tag",
     "weight": 0.0,
     "signed": false,
-    "desc": "Willingness to travel or work at remote locations \u2014 informational tag only, not directly scored"
+    "desc": "Willingness to travel or work at remote locations — informational tag only, not directly scored"
   },
   {
     "key": "mat",
@@ -257,6 +271,6 @@
     "type": "tag",
     "weight": 0.0,
     "signed": false,
-    "desc": "Expressed interest in materials science \u2014 informational tag only"
+    "desc": "Expressed interest in materials science — informational tag only"
   }
 ]
